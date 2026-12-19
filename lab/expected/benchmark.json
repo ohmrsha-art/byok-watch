@@ -1,0 +1,1098 @@
+{
+  "trials": 3,
+  "identical": true,
+  "levels": {
+    "http": {
+      "final_match": 1,
+      "any_match": 1,
+      "wrong": 3,
+      "abstain": 5,
+      "healthy_alerts": 0,
+      "baseline_matches": 0,
+      "requests": 30
+    },
+    "scope": {
+      "final_match": 2,
+      "any_match": 2,
+      "wrong": 3,
+      "abstain": 4,
+      "healthy_alerts": 0,
+      "baseline_matches": 0,
+      "requests": 30
+    },
+    "settings": {
+      "final_match": 5,
+      "any_match": 6,
+      "wrong": 1,
+      "abstain": 3,
+      "healthy_alerts": 0,
+      "baseline_matches": 0,
+      "requests": 30
+    },
+    "deep": {
+      "final_match": 7,
+      "any_match": 8,
+      "wrong": 1,
+      "abstain": 1,
+      "healthy_alerts": 0,
+      "baseline_matches": 0,
+      "requests": 30
+    }
+  },
+  "cases": [
+    {
+      "workload": "lost_option",
+      "fault": {
+        "off": {
+          "outcome": "reasoning",
+          "events": [],
+          "statuses": [
+            200,
+            400,
+            200
+          ]
+        },
+        "http": {
+          "outcome": "reasoning",
+          "events": [
+            {
+              "code": "format",
+              "baseline": "format",
+              "evidence": "provider_error",
+              "status": 400
+            }
+          ],
+          "statuses": [
+            200,
+            400,
+            200
+          ],
+          "final": "format",
+          "score": "wrong"
+        },
+        "scope": {
+          "outcome": "reasoning",
+          "events": [
+            {
+              "code": "format",
+              "baseline": "format",
+              "evidence": "provider_error",
+              "status": 400
+            }
+          ],
+          "statuses": [
+            200,
+            400,
+            200
+          ],
+          "final": "format",
+          "score": "wrong"
+        },
+        "settings": {
+          "outcome": "reasoning",
+          "events": [
+            {
+              "code": "format",
+              "baseline": "format",
+              "evidence": "provider_error",
+              "status": 400
+            },
+            {
+              "code": "options",
+              "baseline": "unknown",
+              "evidence": "thinking_changed",
+              "status": 200
+            }
+          ],
+          "statuses": [
+            200,
+            400,
+            200
+          ],
+          "final": "options",
+          "score": "final_match"
+        },
+        "deep": {
+          "outcome": "reasoning",
+          "events": [
+            {
+              "code": "format",
+              "baseline": "format",
+              "evidence": "provider_error",
+              "status": 400
+            },
+            {
+              "code": "options",
+              "baseline": "unknown",
+              "evidence": "thinking_changed",
+              "status": 200
+            }
+          ],
+          "statuses": [
+            200,
+            400,
+            200
+          ],
+          "final": "options",
+          "score": "final_match"
+        }
+      },
+      "healthy": {
+        "off": {
+          "outcome": "disabled",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        },
+        "http": {
+          "outcome": "disabled",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        },
+        "scope": {
+          "outcome": "disabled",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        },
+        "settings": {
+          "outcome": "disabled",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        },
+        "deep": {
+          "outcome": "disabled",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        }
+      },
+      "key": "103",
+      "issue": "https://github.com/kodustech/kodus-ai/issues/2267",
+      "ref": "https://github.com/kodustech/kodus-ai/issues/2267#issuecomment-6580992108",
+      "accepted": [
+        "options"
+      ]
+    },
+    {
+      "workload": "agent",
+      "fault": {
+        "off": {
+          "outcome": "http_401",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            401
+          ]
+        },
+        "http": {
+          "outcome": "http_401",
+          "events": [
+            {
+              "code": "auth",
+              "baseline": "auth",
+              "evidence": "provider_error",
+              "status": 401
+            }
+          ],
+          "statuses": [
+            200,
+            200,
+            401
+          ],
+          "final": "auth",
+          "score": "wrong"
+        },
+        "scope": {
+          "outcome": "http_401",
+          "events": [
+            {
+              "code": "auth",
+              "baseline": "auth",
+              "evidence": "provider_error",
+              "status": 401
+            }
+          ],
+          "statuses": [
+            200,
+            200,
+            401
+          ],
+          "final": "auth",
+          "score": "wrong"
+        },
+        "settings": {
+          "outcome": "http_401",
+          "events": [
+            {
+              "code": "credential_source",
+              "baseline": "auth",
+              "evidence": "outgoing_key_differs",
+              "status": 401
+            }
+          ],
+          "statuses": [
+            200,
+            200,
+            401
+          ],
+          "final": "credential_source",
+          "score": "final_match"
+        },
+        "deep": {
+          "outcome": "http_401",
+          "events": [
+            {
+              "code": "credential_source",
+              "baseline": "auth",
+              "evidence": "outgoing_key_differs",
+              "status": 401
+            }
+          ],
+          "statuses": [
+            200,
+            200,
+            401
+          ],
+          "final": "credential_source",
+          "score": "final_match"
+        }
+      },
+      "healthy": {
+        "off": {
+          "outcome": "answered",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        },
+        "http": {
+          "outcome": "answered",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        },
+        "scope": {
+          "outcome": "answered",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        },
+        "settings": {
+          "outcome": "answered",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        },
+        "deep": {
+          "outcome": "answered",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        }
+      },
+      "key": "106",
+      "issue": "https://github.com/logancyang/obsidian-copilot/issues/3837",
+      "ref": "https://github.com/logancyang/obsidian-copilot/pull/4148",
+      "accepted": [
+        "handoff",
+        "credential_source"
+      ]
+    },
+    {
+      "workload": "stream",
+      "fault": {
+        "off": {
+          "outcome": "IndexError",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "http": {
+          "outcome": "IndexError",
+          "events": [],
+          "statuses": [
+            200
+          ],
+          "final": "unknown",
+          "score": "abstain"
+        },
+        "scope": {
+          "outcome": "IndexError",
+          "events": [
+            {
+              "code": "stream",
+              "baseline": "unknown",
+              "evidence": "stream_tail_exception",
+              "status": null
+            }
+          ],
+          "statuses": [
+            200
+          ],
+          "final": "stream",
+          "score": "final_match"
+        },
+        "settings": {
+          "outcome": "IndexError",
+          "events": [
+            {
+              "code": "stream",
+              "baseline": "unknown",
+              "evidence": "stream_tail_exception",
+              "status": null
+            }
+          ],
+          "statuses": [
+            200
+          ],
+          "final": "stream",
+          "score": "final_match"
+        },
+        "deep": {
+          "outcome": "IndexError",
+          "events": [
+            {
+              "code": "stream",
+              "baseline": "unknown",
+              "evidence": "stream_tail_exception",
+              "status": null
+            }
+          ],
+          "statuses": [
+            200
+          ],
+          "final": "stream",
+          "score": "final_match"
+        }
+      },
+      "healthy": {
+        "off": {
+          "outcome": "complete",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "http": {
+          "outcome": "complete",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "scope": {
+          "outcome": "complete",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "settings": {
+          "outcome": "complete",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "deep": {
+          "outcome": "complete",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        }
+      },
+      "key": "107",
+      "issue": "https://github.com/meisijiya/VidDigest-v1/issues/65",
+      "ref": "https://github.com/meisijiya/VidDigest-v1/commit/4406d317de99d08245ca19af5dc3710f23860f7d",
+      "accepted": [
+        "stream"
+      ]
+    },
+    {
+      "workload": "discovery",
+      "fault": {
+        "off": {
+          "outcome": "needed_version",
+          "events": [],
+          "statuses": [
+            200,
+            200
+          ]
+        },
+        "http": {
+          "outcome": "needed_version",
+          "events": [
+            {
+              "code": "protocol",
+              "baseline": "unknown",
+              "evidence": "versioned_discovery_worked",
+              "status": null
+            }
+          ],
+          "statuses": [
+            200,
+            200
+          ],
+          "final": "protocol",
+          "score": "final_match"
+        },
+        "scope": {
+          "outcome": "needed_version",
+          "events": [
+            {
+              "code": "protocol",
+              "baseline": "unknown",
+              "evidence": "versioned_discovery_worked",
+              "status": null
+            }
+          ],
+          "statuses": [
+            200,
+            200
+          ],
+          "final": "protocol",
+          "score": "final_match"
+        },
+        "settings": {
+          "outcome": "needed_version",
+          "events": [
+            {
+              "code": "protocol",
+              "baseline": "unknown",
+              "evidence": "versioned_discovery_worked",
+              "status": null
+            }
+          ],
+          "statuses": [
+            200,
+            200
+          ],
+          "final": "protocol",
+          "score": "final_match"
+        },
+        "deep": {
+          "outcome": "needed_version",
+          "events": [
+            {
+              "code": "protocol",
+              "baseline": "unknown",
+              "evidence": "versioned_discovery_worked",
+              "status": null
+            }
+          ],
+          "statuses": [
+            200,
+            200
+          ],
+          "final": "protocol",
+          "score": "final_match"
+        }
+      },
+      "healthy": {
+        "off": {
+          "outcome": "listed",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "http": {
+          "outcome": "listed",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "scope": {
+          "outcome": "listed",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "settings": {
+          "outcome": "listed",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "deep": {
+          "outcome": "listed",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        }
+      },
+      "key": "120",
+      "issue": "https://github.com/logancyang/obsidian-copilot/issues/3641",
+      "ref": "https://github.com/logancyang/obsidian-copilot/pull/4034",
+      "accepted": [
+        "protocol",
+        "endpoint"
+      ]
+    },
+    {
+      "workload": "launch",
+      "fault": {
+        "off": {
+          "outcome": "launch_502",
+          "events": [],
+          "statuses": []
+        },
+        "http": {
+          "outcome": "launch_502",
+          "events": [],
+          "statuses": [],
+          "final": "unknown",
+          "score": "abstain"
+        },
+        "scope": {
+          "outcome": "launch_502",
+          "events": [],
+          "statuses": [],
+          "final": "unknown",
+          "score": "abstain"
+        },
+        "settings": {
+          "outcome": "launch_502",
+          "events": [],
+          "statuses": [],
+          "final": "unknown",
+          "score": "abstain"
+        },
+        "deep": {
+          "outcome": "launch_502",
+          "events": [
+            {
+              "code": "local",
+              "baseline": "unknown",
+              "evidence": "local_setup_exception",
+              "status": null
+            }
+          ],
+          "statuses": [],
+          "final": "local",
+          "score": "final_match"
+        }
+      },
+      "healthy": {
+        "off": {
+          "outcome": "started",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "http": {
+          "outcome": "started",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "scope": {
+          "outcome": "started",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "settings": {
+          "outcome": "started",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "deep": {
+          "outcome": "started",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        }
+      },
+      "key": "2007",
+      "issue": "https://github.com/olivaresai/olivares/issues/326",
+      "ref": "https://github.com/olivaresai/olivares/issues/326",
+      "accepted": [
+        "local"
+      ]
+    },
+    {
+      "workload": "tooling",
+      "fault": {
+        "off": {
+          "outcome": "http_400",
+          "events": [],
+          "statuses": [
+            200,
+            400
+          ]
+        },
+        "http": {
+          "outcome": "http_400",
+          "events": [],
+          "statuses": [
+            200,
+            400
+          ],
+          "final": "unknown",
+          "score": "abstain"
+        },
+        "scope": {
+          "outcome": "http_400",
+          "events": [],
+          "statuses": [
+            200,
+            400
+          ],
+          "final": "unknown",
+          "score": "abstain"
+        },
+        "settings": {
+          "outcome": "http_400",
+          "events": [],
+          "statuses": [
+            200,
+            400
+          ],
+          "final": "unknown",
+          "score": "abstain"
+        },
+        "deep": {
+          "outcome": "http_400",
+          "events": [],
+          "statuses": [
+            200,
+            400
+          ],
+          "final": "unknown",
+          "score": "abstain"
+        }
+      },
+      "healthy": {
+        "off": {
+          "outcome": "answered",
+          "events": [],
+          "statuses": [
+            200,
+            200
+          ]
+        },
+        "http": {
+          "outcome": "answered",
+          "events": [],
+          "statuses": [
+            200,
+            200
+          ]
+        },
+        "scope": {
+          "outcome": "answered",
+          "events": [],
+          "statuses": [
+            200,
+            200
+          ]
+        },
+        "settings": {
+          "outcome": "answered",
+          "events": [],
+          "statuses": [
+            200,
+            200
+          ]
+        },
+        "deep": {
+          "outcome": "answered",
+          "events": [],
+          "statuses": [
+            200,
+            200
+          ]
+        }
+      },
+      "key": "2011",
+      "issue": "https://github.com/MntDew1031/fusion/issues/3",
+      "ref": "https://github.com/MntDew1031/fusion/issues/3#issuecomment-7631575949",
+      "accepted": [
+        "capability",
+        "parameter"
+      ]
+    },
+    {
+      "workload": "effort",
+      "fault": {
+        "off": {
+          "outcome": "xhigh",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "http": {
+          "outcome": "xhigh",
+          "events": [],
+          "statuses": [
+            200
+          ],
+          "final": "unknown",
+          "score": "abstain"
+        },
+        "scope": {
+          "outcome": "xhigh",
+          "events": [],
+          "statuses": [
+            200
+          ],
+          "final": "unknown",
+          "score": "abstain"
+        },
+        "settings": {
+          "outcome": "xhigh",
+          "events": [
+            {
+              "code": "options",
+              "baseline": "unknown",
+              "evidence": "reasoning_effort_changed",
+              "status": 200
+            }
+          ],
+          "statuses": [
+            200
+          ],
+          "final": "options",
+          "score": "final_match"
+        },
+        "deep": {
+          "outcome": "xhigh",
+          "events": [
+            {
+              "code": "options",
+              "baseline": "unknown",
+              "evidence": "reasoning_effort_changed",
+              "status": 200
+            }
+          ],
+          "statuses": [
+            200
+          ],
+          "final": "options",
+          "score": "final_match"
+        }
+      },
+      "healthy": {
+        "off": {
+          "outcome": "medium",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "http": {
+          "outcome": "medium",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "scope": {
+          "outcome": "medium",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "settings": {
+          "outcome": "medium",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        },
+        "deep": {
+          "outcome": "medium",
+          "events": [],
+          "statuses": [
+            200
+          ]
+        }
+      },
+      "key": "4004",
+      "issue": "https://github.com/antigem/antigem/issues/291",
+      "ref": "https://github.com/antigem/antigem/issues/291#issuecomment-7649849052",
+      "accepted": [
+        "options"
+      ]
+    },
+    {
+      "workload": "precedence",
+      "fault": {
+        "off": {
+          "outcome": "llm_auth_failed",
+          "events": [],
+          "statuses": []
+        },
+        "http": {
+          "outcome": "llm_auth_failed",
+          "events": [],
+          "statuses": [],
+          "final": "unknown",
+          "score": "abstain"
+        },
+        "scope": {
+          "outcome": "llm_auth_failed",
+          "events": [],
+          "statuses": [],
+          "final": "unknown",
+          "score": "abstain"
+        },
+        "settings": {
+          "outcome": "llm_auth_failed",
+          "events": [],
+          "statuses": [],
+          "final": "unknown",
+          "score": "abstain"
+        },
+        "deep": {
+          "outcome": "llm_auth_failed",
+          "events": [
+            {
+              "code": "credential_source",
+              "baseline": "unknown",
+              "evidence": "resolver_key_differs",
+              "status": null
+            }
+          ],
+          "statuses": [],
+          "final": "credential_source",
+          "score": "final_match"
+        }
+      },
+      "healthy": {
+        "off": {
+          "outcome": "configured",
+          "events": [],
+          "statuses": []
+        },
+        "http": {
+          "outcome": "configured",
+          "events": [],
+          "statuses": []
+        },
+        "scope": {
+          "outcome": "configured",
+          "events": [],
+          "statuses": []
+        },
+        "settings": {
+          "outcome": "configured",
+          "events": [],
+          "statuses": []
+        },
+        "deep": {
+          "outcome": "configured",
+          "events": [],
+          "statuses": []
+        }
+      },
+      "key": "5013",
+      "issue": "https://github.com/hydra-db/selfgraph/issues/1252",
+      "ref": "https://github.com/hydra-db/selfgraph/pull/1253",
+      "accepted": [
+        "credential_source"
+      ]
+    },
+    {
+      "workload": "rotation",
+      "fault": {
+        "off": {
+          "outcome": "old_ok_new_rejected",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            401
+          ]
+        },
+        "http": {
+          "outcome": "old_ok_new_rejected",
+          "events": [
+            {
+              "code": "auth",
+              "baseline": "auth",
+              "evidence": "provider_error",
+              "status": 401
+            }
+          ],
+          "statuses": [
+            200,
+            200,
+            401
+          ],
+          "final": "auth",
+          "score": "wrong"
+        },
+        "scope": {
+          "outcome": "old_ok_new_rejected",
+          "events": [
+            {
+              "code": "auth",
+              "baseline": "auth",
+              "evidence": "provider_error",
+              "status": 401
+            }
+          ],
+          "statuses": [
+            200,
+            200,
+            401
+          ],
+          "final": "auth",
+          "score": "wrong"
+        },
+        "settings": {
+          "outcome": "old_ok_new_rejected",
+          "events": [
+            {
+              "code": "credential_source",
+              "baseline": "unknown",
+              "evidence": "outgoing_key_differs",
+              "status": 200
+            },
+            {
+              "code": "auth",
+              "baseline": "auth",
+              "evidence": "provider_error",
+              "status": 401
+            }
+          ],
+          "statuses": [
+            200,
+            200,
+            401
+          ],
+          "final": "auth",
+          "score": "wrong"
+        },
+        "deep": {
+          "outcome": "old_ok_new_rejected",
+          "events": [
+            {
+              "code": "credential_source",
+              "baseline": "unknown",
+              "evidence": "outgoing_key_differs",
+              "status": 200
+            },
+            {
+              "code": "auth",
+              "baseline": "auth",
+              "evidence": "provider_error",
+              "status": 401
+            }
+          ],
+          "statuses": [
+            200,
+            200,
+            401
+          ],
+          "final": "auth",
+          "score": "wrong"
+        }
+      },
+      "healthy": {
+        "off": {
+          "outcome": "both_ok",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        },
+        "http": {
+          "outcome": "both_ok",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        },
+        "scope": {
+          "outcome": "both_ok",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        },
+        "settings": {
+          "outcome": "both_ok",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        },
+        "deep": {
+          "outcome": "both_ok",
+          "events": [],
+          "statuses": [
+            200,
+            200,
+            200
+          ]
+        }
+      },
+      "key": "5083",
+      "issue": "https://github.com/getloopscale/loopzero/issues/49",
+      "ref": "https://github.com/getloopscale/loopzero/issues/49",
+      "accepted": [
+        "credential_source"
+      ]
+    }
+  ],
+  "total_workflows": 270,
+  "total_requests": 450
+}

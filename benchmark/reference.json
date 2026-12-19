@@ -1,0 +1,715 @@
+[
+  {
+    "key": "1002",
+    "issue": "https://github.com/elegantelefant/rumble/issues/217",
+    "opened": "2026-12-09",
+    "closed": "2026-12-10",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [
+      "route"
+    ],
+    "grade": "follow-up",
+    "reason": "The routing change adds a distinct Anthropic destination for the Claude selection. The original contrast came from a code audit.",
+    "ref": "https://github.com/elegantelefant/rumble/pull/226"
+  },
+  {
+    "key": "1004",
+    "issue": "https://github.com/CommandCodeAI/desktop/issues/205",
+    "opened": "2026-12-05",
+    "closed": "2026-12-08",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [
+      "catalog"
+    ],
+    "grade": "follow-up",
+    "reason": "A second reproduction and the 0.2.2 retest support a picker that omitted the configured providers. A commenter links a duplicate outside this sample.",
+    "ref": "https://github.com/CommandCodeAI/desktop/issues/205"
+  },
+  {
+    "key": "1015",
+    "issue": "https://github.com/simplexai-labs/linger/issues/426",
+    "opened": "2026-11-21",
+    "closed": "2026-11-22",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "network"
+    ],
+    "grade": "follow-up",
+    "reason": "The gateway was no longer listening. The fix remounts it before the next run. Checking reachability from the calling host is useful.",
+    "ref": "https://github.com/simplexai-labs/linger/pull/428"
+  },
+  {
+    "key": "1018",
+    "issue": "https://github.com/alaa157/caregiver-daily-notes/issues/729",
+    "opened": "2026-11-17",
+    "closed": "2026-11-17",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "response"
+    ],
+    "grade": "follow-up",
+    "reason": "The fix preserves specific reasons through the service and controller. This targets lost detail in the connection test, regardless of the underlying provider error.",
+    "ref": "https://github.com/alaa157/caregiver-daily-notes/pull/787"
+  },
+  {
+    "key": "1019",
+    "issue": "https://github.com/haxllo/nex/issues/218",
+    "opened": "2026-11-15",
+    "closed": "2026-11-16",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "response"
+    ],
+    "grade": "follow-up",
+    "reason": "The adapter change handles the provider's length stop instead of treating a partial reply as success. No special streaming behavior is required.",
+    "ref": "https://github.com/haxllo/nex/pull/240"
+  },
+  {
+    "key": "1021",
+    "issue": "https://github.com/haxllo/nex/issues/189",
+    "opened": "2026-11-13",
+    "closed": "2026-11-14",
+    "reason_closed": "not_planned",
+    "comments_seen": 1,
+    "accepted": [],
+    "grade": "uncertain",
+    "reason": "A tracker link and closure give no clear account of whether storage, instance choice or loading failed.",
+    "ref": "https://github.com/haxllo/nex/issues/189"
+  },
+  {
+    "key": "1023",
+    "issue": "https://github.com/kodustech/kodus-ai/issues/2431",
+    "opened": "2026-11-06",
+    "closed": "2026-11-17",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "local"
+    ],
+    "grade": "follow-up",
+    "reason": "QA confirmed the filter hid the manual entry action and retested the changed picker. This stopped setup before any request to the selected model.",
+    "ref": "https://github.com/kodustech/kodus-ai/issues/2431"
+  },
+  {
+    "key": "1024",
+    "issue": "https://github.com/kodustech/kodus-ai/issues/2430",
+    "opened": "2026-11-06",
+    "closed": "2026-11-17",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "catalog",
+      "format"
+    ],
+    "grade": "follow-up",
+    "reason": "QA and the adapter change confirm the import expected a wrapper around the model array. Either a parser or a catalog check reaches it.",
+    "ref": "https://github.com/kodustech/kodus-ai/pull/2438"
+  },
+  {
+    "key": "1025",
+    "issue": "https://github.com/kodustech/kodus-ai/issues/2429",
+    "opened": "2026-11-06",
+    "closed": "2026-11-11",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The failing message contained a broken character where the application cut the review text. QA retested the same boundary with the fix.",
+    "ref": "https://github.com/kodustech/kodus-ai/pull/2439"
+  },
+  {
+    "key": "1535",
+    "issue": "https://github.com/microsoft/copilot-intellij-feedback/issues/1937",
+    "opened": "2026-07-23",
+    "closed": "2026-07-24",
+    "reason_closed": "completed",
+    "comments_seen": 5,
+    "accepted": [
+      "protocol",
+      "endpoint"
+    ],
+    "grade": "direct",
+    "reason": "The same key worked with a custom URL. The default worked intermittently after an update. This supports comparing the presets but gives no reliable fix.",
+    "ref": "https://github.com/microsoft/copilot-intellij-feedback/issues/1937"
+  },
+  {
+    "key": "2004",
+    "issue": "https://github.com/langfuse/langfuse/issues/21992",
+    "opened": "2026-12-12",
+    "closed": "2026-12-14",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "options"
+    ],
+    "grade": "follow-up",
+    "reason": "The Topics change stores and forwards an effort setting after probing compatible choices. The original account of the missing option required code inspection.",
+    "ref": "https://github.com/langfuse/langfuse/pull/21569"
+  },
+  {
+    "key": "2005",
+    "issue": "https://github.com/octopush-sh/octopush/issues/1578",
+    "opened": "2026-12-11",
+    "closed": "2026-12-12",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [
+      "parameter",
+      "capability"
+    ],
+    "grade": "follow-up",
+    "reason": "The gateway change avoids a forced tool for the affected models. Isolating forced tools or changing the rejected tool choice is appropriate.",
+    "ref": "https://github.com/octopush-sh/octopush/pull/1586"
+  },
+  {
+    "key": "2006",
+    "issue": "https://github.com/vastsa/PI-Desktop/issues/2865",
+    "opened": "2026-12-11",
+    "closed": "2026-12-11",
+    "reason_closed": "not_planned",
+    "comments_seen": 2,
+    "accepted": [],
+    "grade": "uncertain",
+    "reason": "The maintainer could not reproduce the rejection on the named backend. The reporter suspected an intermediary and no one isolated the failing layer.",
+    "ref": "https://github.com/vastsa/PI-Desktop/issues/2865"
+  },
+  {
+    "key": "2007",
+    "issue": "https://github.com/olivaresai/olivares/issues/326",
+    "opened": "2026-12-11",
+    "closed": "2026-12-18",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "local"
+    ],
+    "grade": "follow-up",
+    "reason": "After the local runtime fix, the reporter verified that sessions started and a local endpoint received calls. The original failure happened before any provider traffic.",
+    "ref": "https://github.com/olivaresai/olivares/issues/326"
+  },
+  {
+    "key": "2009",
+    "issue": "https://github.com/LanternOps/breeze/issues/13774",
+    "opened": "2026-12-10",
+    "closed": "2026-12-12",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The adapter sent the old token limit. The follow-up confirms that retrying with the provider's replacement field addresses that rejection.",
+    "ref": "https://github.com/LanternOps/breeze/pull/13777"
+  },
+  {
+    "key": "2010",
+    "issue": "https://github.com/adaptivemcp/agent/issues/140",
+    "opened": "2026-12-10",
+    "closed": "2026-12-12",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [
+      "auth",
+      "local"
+    ],
+    "grade": "follow-up",
+    "reason": "The SDK required a credential even for a local endpoint. The release handles that constructor requirement separately from missing credentials for hosted services.",
+    "ref": "https://github.com/adaptivemcp/agent/issues/140"
+  },
+  {
+    "key": "2011",
+    "issue": "https://github.com/MntDew1031/fusion/issues/3",
+    "opened": "2026-12-10",
+    "closed": "2026-12-13",
+    "reason_closed": "completed",
+    "comments_seen": 4,
+    "accepted": [
+      "capability",
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The release retries without the parallel tool-call option and handles servers without tool support. The original 400 alone did not name that option.",
+    "ref": "https://github.com/MntDew1031/fusion/issues/3#issuecomment-7631575949"
+  },
+  {
+    "key": "2012",
+    "issue": "https://github.com/haru/redmine_ai_helper/issues/596",
+    "opened": "2026-12-10",
+    "closed": "2026-12-12",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "endpoint",
+      "protocol"
+    ],
+    "grade": "follow-up",
+    "reason": "Version 3.14.1 added a protocol selector for compatible deployments that lack Responses. Choosing Chat Completions restores the older route.",
+    "ref": "https://github.com/haru/redmine_ai_helper/issues/596#issuecomment-7645835740"
+  },
+  {
+    "key": "2015",
+    "issue": "https://github.com/turtton/evorch/issues/1669",
+    "opened": "2026-12-09",
+    "closed": "2026-12-10",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The adapter fix removes unsupported top-level composition keywords from tool schemas. The rejection already names the offending structure.",
+    "ref": "https://github.com/turtton/evorch/pull/1671"
+  },
+  {
+    "key": "2017",
+    "issue": "https://github.com/getloopscale/loop-mem/issues/368",
+    "opened": "2026-12-09",
+    "closed": "2026-12-10",
+    "reason_closed": "completed",
+    "comments_seen": 3,
+    "accepted": [
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The maintainer confirmed that reflection sent a lone system turn. The change puts source memories in a separate user message.",
+    "ref": "https://github.com/getloopscale/loop-mem/issues/368#issuecomment-7597674544"
+  },
+  {
+    "key": "3002",
+    "issue": "https://github.com/AffluentMods/ZestSSH/issues/1",
+    "opened": "2026-12-09",
+    "closed": "2026-12-14",
+    "reason_closed": "completed",
+    "comments_seen": 4,
+    "accepted": [
+      "endpoint",
+      "capability",
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The provider named the incompatible field and a different route. One option change failed. The reporter confirmed that moving tool use to Azure Responses worked. Credit identifying the conflict.",
+    "ref": "https://github.com/AffluentMods/ZestSSH/issues/1"
+  },
+  {
+    "key": "3005",
+    "issue": "https://github.com/Quantco/dataframely/issues/434",
+    "opened": "2026-12-02",
+    "closed": "2026-12-03",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [
+      "options",
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The schema generator supplied extreme minimum and maximum values even when none were chosen. The change removes those implicit bounds.",
+    "ref": "https://github.com/Quantco/dataframely/pull/435"
+  },
+  {
+    "key": "3006",
+    "issue": "https://github.com/businesscentralal/bc-origo-bifrost-language-models/issues/181",
+    "opened": "2026-11-30",
+    "closed": "2026-11-30",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "parameter",
+      "endpoint"
+    ],
+    "grade": "follow-up",
+    "reason": "The adapter change supports the correct Responses request shape. The error already names the required input field.",
+    "ref": "https://github.com/businesscentralal/bc-origo-bifrost-language-models/pull/182"
+  },
+  {
+    "key": "3010",
+    "issue": "https://github.com/BerriAI/litellm/issues/52644",
+    "opened": "2026-11-18",
+    "closed": "2026-11-23",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "route"
+    ],
+    "grade": "follow-up",
+    "reason": "The fix restricts Azure passthrough matches to Azure-backed groups. The conflicting provider selected by name is the useful distinction.",
+    "ref": "https://github.com/BerriAI/litellm/pull/53904"
+  },
+  {
+    "key": "3018",
+    "issue": "https://github.com/coder/coder/issues/31714",
+    "opened": "2026-11-03",
+    "closed": "2026-12-02",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The patch supplies the supported completion budget to the affected Azure reasoning models. The provider error already specifies the field.",
+    "ref": "https://github.com/coder/coder/pull/31952"
+  },
+  {
+    "key": "3573",
+    "issue": "https://github.com/openai/openai-java/issues/715",
+    "opened": "2026-04-07",
+    "closed": "2026-10-16",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "options"
+    ],
+    "grade": "follow-up",
+    "reason": "The merged change allows disabling automatic telemetry. Comparing extra request options with the actual HTTP headers is the nearest action. There is no dedicated header-count label.",
+    "ref": "https://github.com/openai/openai-java/pull/1199"
+  },
+  {
+    "key": "3575",
+    "issue": "https://github.com/backstage/community-plugins/issues/8402",
+    "opened": "2026-04-02",
+    "closed": "2026-05-08",
+    "reason_closed": "completed",
+    "comments_seen": 5,
+    "accepted": [
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The first patch missed custom deployment names. The reporter forced the newer limit field and received a successful response.",
+    "ref": "https://github.com/backstage/community-plugins/issues/8402#issuecomment-4377720579"
+  },
+  {
+    "key": "3577",
+    "issue": "https://github.com/backstage/community-plugins/issues/8387",
+    "opened": "2026-04-01",
+    "closed": "2026-09-27",
+    "reason_closed": "not_planned",
+    "comments_seen": 8,
+    "accepted": [],
+    "grade": "uncertain",
+    "reason": "Trying an alternative URL exposed a deployment error. Neither the version hypothesis nor deployment configuration was verified before inactivity closure.",
+    "ref": "https://github.com/backstage/community-plugins/issues/8387#issuecomment-4176483241"
+  },
+  {
+    "key": "3578",
+    "issue": "https://github.com/langgenius/dify-official-plugins/issues/2808",
+    "opened": "2026-03-30",
+    "closed": "2026-04-15",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "options",
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The adapter change handles document input during request conversion. Comparing supplied content with the outgoing message or inspecting that field is useful.",
+    "ref": "https://github.com/langgenius/dify-official-plugins/pull/2809"
+  },
+  {
+    "key": "3579",
+    "issue": "https://github.com/BerriAI/litellm/issues/24764",
+    "opened": "2026-03-29",
+    "closed": "2026-07-06",
+    "reason_closed": "not_planned",
+    "comments_seen": 1,
+    "accepted": [
+      "options",
+      "parameter"
+    ],
+    "grade": "direct",
+    "reason": "The opening report describes tools disappearing from a fallback request that retained tool choice. Inactivity closure supplies no confirmation of the proposed mutation mechanism.",
+    "ref": "https://github.com/BerriAI/litellm/issues/24764"
+  },
+  {
+    "key": "4001",
+    "issue": "https://github.com/openbot-hub/openbot/issues/29857",
+    "opened": "2026-12-12",
+    "closed": "2026-12-13",
+    "reason_closed": "not_planned",
+    "comments_seen": 1,
+    "accepted": [
+      "catalog"
+    ],
+    "grade": "direct",
+    "reason": "The opening list shows rewritten identifiers. The project calls this intentional. There is no demonstration that a subsequent inference request used a bad ID.",
+    "ref": "https://github.com/openbot-hub/openbot/issues/29857"
+  },
+  {
+    "key": "4002",
+    "issue": "https://github.com/Security-Society-at-LSU/omgui/issues/1221",
+    "opened": "2026-12-12",
+    "closed": "2026-12-12",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [
+      "auth",
+      "local"
+    ],
+    "grade": "follow-up",
+    "reason": "The settings change supplies the authentication choice needed to save a provider. Either the key requirement or local validation merits investigation.",
+    "ref": "https://github.com/Security-Society-at-LSU/omgui/pull/1224"
+  },
+  {
+    "key": "4004",
+    "issue": "https://github.com/antigem/antigem/issues/291",
+    "opened": "2026-12-12",
+    "closed": "2026-12-12",
+    "reason_closed": "completed",
+    "comments_seen": 7,
+    "accepted": [
+      "options"
+    ],
+    "grade": "follow-up",
+    "reason": "A follow-up inspected native CLI payloads on the custom endpoint and the maintainer accepted the discrepancy. Compare what the app selected with what it sent.",
+    "ref": "https://github.com/antigem/antigem/issues/291#issuecomment-7649849052"
+  },
+  {
+    "key": "4007",
+    "issue": "https://github.com/marcusquinn/aidevops/issues/42647",
+    "opened": "2026-12-11",
+    "closed": "2026-12-11",
+    "reason_closed": "completed",
+    "comments_seen": 6,
+    "accepted": [
+      "local",
+      "route"
+    ],
+    "grade": "follow-up",
+    "reason": "The isolated launch configuration lost the local provider definition. The patch preserves it. Compare destination resolution or inspect local setup.",
+    "ref": "https://github.com/marcusquinn/aidevops/pull/42658"
+  },
+  {
+    "key": "4009",
+    "issue": "https://github.com/marcusquinn/aidevops/issues/42627",
+    "opened": "2026-12-11",
+    "closed": "2026-12-11",
+    "reason_closed": "completed",
+    "comments_seen": 5,
+    "accepted": [
+      "route"
+    ],
+    "grade": "follow-up",
+    "reason": "The availability check skipped the configured primary even though another selector found it. The released change adds checks for routing-table providers.",
+    "ref": "https://github.com/marcusquinn/aidevops/pull/42634"
+  },
+  {
+    "key": "4011",
+    "issue": "https://github.com/marcusquinn/aidevops/issues/42590",
+    "opened": "2026-12-10",
+    "closed": "2026-12-10",
+    "reason_closed": "completed",
+    "comments_seen": 5,
+    "accepted": [
+      "local"
+    ],
+    "grade": "follow-up",
+    "reason": "The migration tool did not load JSONC provider settings. The fix extends local configuration discovery before any provider call.",
+    "ref": "https://github.com/marcusquinn/aidevops/pull/42599"
+  },
+  {
+    "key": "4014",
+    "issue": "https://github.com/EvolvingLMMs-Lab/the-harness/issues/616",
+    "opened": "2026-12-10",
+    "closed": "2026-12-10",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "options",
+      "capability"
+    ],
+    "grade": "follow-up",
+    "reason": "The maintainer confirmed that streaming was not enabled on the custom adapter. Inspect the request setting or adapter support before debugging event parsing.",
+    "ref": "https://github.com/EvolvingLMMs-Lab/the-harness/issues/616#issuecomment-7579834579"
+  },
+  {
+    "key": "4017",
+    "issue": "https://github.com/openbot-hub/openbot/issues/26092",
+    "opened": "2026-12-08",
+    "closed": "2026-12-10",
+    "reason_closed": "completed",
+    "comments_seen": 3,
+    "accepted": [
+      "route",
+      "endpoint",
+      "protocol"
+    ],
+    "grade": "follow-up",
+    "reason": "Separate reproductions support the wrong request format when a provider ID collided. The 404 already indicates a useful URL and protocol check.",
+    "ref": "https://github.com/openbot-hub/openbot/pull/26145"
+  },
+  {
+    "key": "4018",
+    "issue": "https://github.com/openai/codex/issues/66287",
+    "opened": "2026-12-08",
+    "closed": "2026-12-14",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "catalog"
+    ],
+    "grade": "follow-up",
+    "reason": "The reporter identified discovery as the cause of the changing picker and reported success disabling it. That does not explain the gateway's intermittent 403.",
+    "ref": "https://github.com/openai/codex/issues/66287"
+  },
+  {
+    "key": "4019",
+    "issue": "https://github.com/openbot-hub/openbot/issues/25885",
+    "opened": "2026-12-08",
+    "closed": "2026-12-11",
+    "reason_closed": "not_planned",
+    "comments_seen": 2,
+    "accepted": [
+      "auth"
+    ],
+    "grade": "follow-up",
+    "reason": "Comparative tests reproduced this message with a rejected key. Direct success with a different stored value does not rule out a credential issue.",
+    "ref": "https://github.com/openbot-hub/openbot/issues/25885"
+  },
+  {
+    "key": "5002",
+    "issue": "https://github.com/LeonBerner/jidoka/issues/366",
+    "opened": "2026-12-12",
+    "closed": "2026-12-13",
+    "reason_closed": "completed",
+    "comments_seen": 3,
+    "accepted": [
+      "credential_source",
+      "handoff"
+    ],
+    "grade": "follow-up",
+    "reason": "The runner fix logs in before executing a step. A later local test covers execution, whereas the opening evidence covered a different path.",
+    "ref": "https://github.com/LeonBerner/jidoka/pull/387"
+  },
+  {
+    "key": "5004",
+    "issue": "https://github.com/openbot-hub/openbot/issues/29743",
+    "opened": "2026-12-12",
+    "closed": "2026-12-16",
+    "reason_closed": "not_planned",
+    "comments_seen": 2,
+    "accepted": [],
+    "grade": "uncertain",
+    "reason": "The maintainer found different retry behavior for channel and agent routines. The affected path was never identified. The balance error alone does not explain missing failover.",
+    "ref": "https://github.com/openbot-hub/openbot/issues/29743"
+  },
+  {
+    "key": "5006",
+    "issue": "https://github.com/yuga-hashimoto/and-code/issues/697",
+    "opened": "2026-12-12",
+    "closed": "2026-12-17",
+    "reason_closed": "completed",
+    "comments_seen": 13,
+    "accepted": [],
+    "grade": "uncertain",
+    "reason": "A later patch fixed a separate 404 on saving custom providers. It did not establish which model or credential produced the original free-tier limit.",
+    "ref": "https://github.com/yuga-hashimoto/and-code/pull/785"
+  },
+  {
+    "key": "5013",
+    "issue": "https://github.com/hydra-db/selfgraph/issues/1252",
+    "opened": "2026-12-12",
+    "closed": "2026-12-12",
+    "reason_closed": "completed",
+    "comments_seen": 3,
+    "accepted": [
+      "credential_source"
+    ],
+    "grade": "follow-up",
+    "reason": "The fix makes explicit key arguments take precedence over both inherited variables. Checking validity alone would miss the selection bug.",
+    "ref": "https://github.com/hydra-db/selfgraph/pull/1253"
+  },
+  {
+    "key": "5031",
+    "issue": "https://github.com/can1357/oh-my-pi/issues/22594",
+    "opened": "2026-12-11",
+    "closed": "2026-12-11",
+    "reason_closed": "completed",
+    "comments_seen": 3,
+    "accepted": [
+      "catalog",
+      "route",
+      "capability"
+    ],
+    "grade": "follow-up",
+    "reason": "A reproduction showed discovery misclassified a search model and selected it for an image tool. Inspect the carrier choice, capability mapping or model catalog.",
+    "ref": "https://github.com/can1357/oh-my-pi/pull/22595"
+  },
+  {
+    "key": "5037",
+    "issue": "https://github.com/burakdede/aisw/issues/305",
+    "opened": "2026-12-11",
+    "closed": "2026-12-11",
+    "reason_closed": "completed",
+    "comments_seen": 4,
+    "accepted": [
+      "credential_source",
+      "handoff"
+    ],
+    "grade": "follow-up",
+    "reason": "Isolated CLI checks and the merged change show the profile had to reach the client through the environment. The tests do not establish service acceptance.",
+    "ref": "https://github.com/burakdede/aisw/pull/307"
+  },
+  {
+    "key": "5043",
+    "issue": "https://github.com/burakdede/aisw/issues/297",
+    "opened": "2026-12-11",
+    "closed": "2026-12-11",
+    "reason_closed": "completed",
+    "comments_seen": 9,
+    "accepted": [
+      "credential_source",
+      "handoff"
+    ],
+    "grade": "follow-up",
+    "reason": "An isolated CLI regression showed that profile activation wrote an unrecognized form. The production fix prepares credentials that the CLI can read.",
+    "ref": "https://github.com/burakdede/aisw/pull/306"
+  },
+  {
+    "key": "5069",
+    "issue": "https://github.com/echohello-dev/opengateway/issues/85",
+    "opened": "2026-12-10",
+    "closed": "2026-12-10",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "response"
+    ],
+    "grade": "follow-up",
+    "reason": "The fix preserves the missing-key configuration error in the bridge, including streaming calls. The reported defect was the misleading translation.",
+    "ref": "https://github.com/echohello-dev/opengateway/pull/86"
+  },
+  {
+    "key": "5080",
+    "issue": "https://github.com/Hal0ai/hal0/issues/4598",
+    "opened": "2026-12-09",
+    "closed": "2026-12-10",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "auth",
+      "policy"
+    ],
+    "grade": "follow-up",
+    "reason": "The follow-up verifies the profile key on discovery routes that rejected it earlier. Checking credential scope or application authorization is useful.",
+    "ref": "https://github.com/Hal0ai/hal0/issues/4598"
+  },
+  {
+    "key": "5083",
+    "issue": "https://github.com/getloopscale/loopzero/issues/49",
+    "opened": "2026-12-09",
+    "closed": "2026-12-09",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "credential_source"
+    ],
+    "grade": "follow-up",
+    "reason": "A controlled rotation retest on the fixed release made an existing session use the new key without restarting. This isolates stale runtime credential selection.",
+    "ref": "https://github.com/getloopscale/loopzero/issues/49"
+  }
+]

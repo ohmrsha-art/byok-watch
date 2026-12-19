@@ -1,0 +1,96 @@
+[
+  {
+    "control": "empty_list_no_alternate_attempt",
+    "events": [],
+    "requests": 1
+  },
+  {
+    "control": "different_credential_same_prompt",
+    "events": [],
+    "requests": 2
+  },
+  {
+    "control": "intentional_key_delegation",
+    "events": [
+      "credential_source"
+    ],
+    "requests": 1
+  },
+  {
+    "control": "deliberate_cost_cap",
+    "events": [
+      "options"
+    ],
+    "requests": 1
+  },
+  {
+    "control": "invalid_first_key",
+    "events": [
+      "auth"
+    ],
+    "requests": 1
+  },
+  {
+    "control": "no_requests_without_local_hook",
+    "events": [],
+    "requests": 0
+  },
+  {
+    "control": "nested_credential_scopes",
+    "events": [],
+    "requests": 2
+  },
+  {
+    "control": "separate_uninstrumented_agent",
+    "events": [],
+    "requests": 1
+  },
+  {
+    "control": "only_old_session_observed",
+    "events": [
+      "credential_source"
+    ],
+    "requests": 1
+  },
+  {
+    "control": "sink_exception_does_not_break_chat",
+    "events": [],
+    "requests": 1
+  },
+  {
+    "control": "duplicate_install_and_detach",
+    "events": [
+      "credential_source"
+    ],
+    "requests": 2
+  },
+  {
+    "control": "same_prompt_tool_pair_http",
+    "events": [
+      "capability"
+    ],
+    "requests": 2
+  },
+  {
+    "control": "same_prompt_tool_pair_deep",
+    "events": [
+      "capability"
+    ],
+    "requests": 2
+  },
+  {
+    "control": "discovery_404_already_in_baseline",
+    "events": [
+      "endpoint",
+      "protocol"
+    ],
+    "requests": 2
+  },
+  {
+    "control": "one_byte_stream_unchanged",
+    "events": [
+      "stream"
+    ],
+    "requests": 0
+  }
+]

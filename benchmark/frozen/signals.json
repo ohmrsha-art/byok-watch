@@ -1,0 +1,445 @@
+[
+  {
+    "key": "103",
+    "symptom": "Kodus dropped the disabled-thinking option on subsequent Together calls after a field error.",
+    "observed": {
+      "status": 400,
+      "error": "missing required field budget_tokens",
+      "configured_option": "disabled",
+      "sent_option": "absent"
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "104",
+    "symptom": "The Anthropic key check rejected the spelling of a lifecycle query parameter.",
+    "observed": {
+      "error": "invalid parameter lifecycle",
+      "status": 400
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "106",
+    "symptom": "Setup verified DeepSeek and regular chat worked. Agent requests then demanded authentication.",
+    "observed": {
+      "error": "authentication required",
+      "check_ok": true,
+      "simple_call_ok": true,
+      "feature_failed": "agent"
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "107",
+    "symptom": "Answer chunks arrived before the UI reported a credential error. Direct streaming included a usage-only final frame.",
+    "observed": {
+      "error": "invalid credential or request failure",
+      "stream_content": true,
+      "stream_error": true
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "114",
+    "symptom": "One Gemini model worked under BYOK. Another had no free quota and fell back to platform billing.",
+    "observed": {
+      "error": "zero free quota"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "118",
+    "symptom": "The xAI trial connection timed out in a hosted deployment.",
+    "observed": {
+      "error": "connect timeout"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "120",
+    "symptom": "Adding /v1 enabled discovery. Saving the provider required removing it again.",
+    "observed": {
+      "same_request_changed_only": "endpoint",
+      "alternate_ok": true
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "123",
+    "symptom": "The same gateway and model stalled on tool turns over Messages and worked over Chat Completions.",
+    "observed": {
+      "same_request_changed_only": "endpoint",
+      "alternate_ok": true
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "124",
+    "symptom": "A Gemini key generated a deck. Editing or creating another deck triggered a sign-in prompt.",
+    "observed": {
+      "error": "sign-in required"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "126",
+    "symptom": "A local BYOK model could not list MCP tools in a disconnected VS Code session.",
+    "observed": {},
+    "provenance": "limited"
+  },
+  {
+    "key": "202",
+    "symptom": "Thinking continued with effort off. A code inspection and paired requests distinguished an omitted option from explicit none.",
+    "observed": {
+      "configured_option": "none",
+      "sent_option": "absent"
+    },
+    "provenance": "source"
+  },
+  {
+    "key": "203",
+    "symptom": "The relay timed out at a large output budget and answered when the budget was cut to 8,192.",
+    "observed": {
+      "error": "timeout",
+      "same_request_changed_only": "size",
+      "alternate_ok": true
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "204",
+    "symptom": "Ollama Cloud passed setup and job extraction. The comparison step failed on the answer format.",
+    "observed": {
+      "error": "unexpected shape",
+      "check_ok": true
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "209",
+    "symptom": "Manual chat and streaming worked, but Coach rejected the request with a generic key, quota or billing notice.",
+    "observed": {
+      "check_ok": true,
+      "simple_call_ok": true,
+      "feature_failed": "coach",
+      "error": "generic rejection"
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "210",
+    "symptom": "OpenCode Go failed in the installer build. A suggested header change was untested.",
+    "observed": {},
+    "provenance": "limited"
+  },
+  {
+    "key": "212",
+    "symptom": "LM Studio returned five model entries to the phone, but the app reported no valid list.",
+    "observed": {
+      "error": "unexpected shape",
+      "provider_metadata": "5 models",
+      "imported_metadata": "no list"
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "213",
+    "symptom": "The workflow explicitly rejected structured output at its local capability check before any provider call.",
+    "observed": {
+      "error": "feature unsupported",
+      "sent": false,
+      "local_error": true,
+      "check_ok": true
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "216",
+    "symptom": "The provisioned provider prefix and the blocked gateway override used different names for the same model.",
+    "observed": {
+      "error": "blocked by policy",
+      "configured_route": "openai-compatible",
+      "sent_route": "lmstudio"
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "217",
+    "symptom": "Catalog refresh failed with an empty key on a keyless server and worked with a dummy value.",
+    "observed": {
+      "error": "key required"
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "222",
+    "symptom": "The mobile Coach returned generic HTTP 400. A direct request to the same model succeeded.",
+    "observed": {
+      "status": 400,
+      "error": "generic request error",
+      "simple_call_ok": true,
+      "feature_failed": "coach"
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "301",
+    "symptom": "Azure explicitly rejected max_tokens on a reasoning deployment in a connection test.",
+    "observed": {
+      "status": 400,
+      "error": "unsupported parameter max_tokens"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "302",
+    "symptom": "A dated API choice worked where the default v1 choice failed. Connection metadata was unavailable.",
+    "observed": {
+      "same_request_changed_only": "endpoint",
+      "alternate_ok": true
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "305",
+    "symptom": "A mock Azure throttle triggered fallback before streaming but produced an unhandled error inside an HTTP 200 event stream.",
+    "observed": {
+      "status": 200,
+      "error": "rate limit",
+      "stream_started": true,
+      "stream_error": true
+    },
+    "provenance": "fixture"
+  },
+  {
+    "key": "309",
+    "symptom": "The Azure discovery path in a URL test omitted the version. A catalog 404 becomes an empty list.",
+    "observed": {
+      "status": 404
+    },
+    "provenance": "fixture"
+  },
+  {
+    "key": "311",
+    "symptom": "Azure returned an explicit incompatibility between reasoning effort and function tools on Chat Completions.",
+    "observed": {
+      "status": 400,
+      "error": "tools not supported with reasoning effort"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "312",
+    "symptom": "Two pinned model names both resolved to one environment-selected Azure deployment in the client constructor.",
+    "observed": {
+      "configured_route": "pinned-deployment",
+      "sent_route": "environment-deployment"
+    },
+    "provenance": "fixture"
+  },
+  {
+    "key": "313",
+    "symptom": "The basic Azure check passed. Its tool call received an explicit error about the reasoning setting.",
+    "observed": {
+      "status": 400,
+      "error": "tools not supported with reasoning effort",
+      "simple_call_ok": true,
+      "feature_failed": "tools"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "320",
+    "symptom": "The Azure Responses request failed on a user identifier beyond the allowed length.",
+    "observed": {
+      "status": 400,
+      "error": "user field too long"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "325",
+    "symptom": "One Azure model passed while a second rejected max_tokens with a suggested replacement.",
+    "observed": {
+      "status": 400,
+      "error": "unsupported parameter max_tokens"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "326",
+    "symptom": "Playground chat worked until tools were enabled. The Azure response rejected an empty value.",
+    "observed": {
+      "error": "invalid field value",
+      "simple_call_ok": true,
+      "feature_failed": "tools"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "402",
+    "symptom": "A local comparison of releases resolved a built-in selection to a custom endpoint after an upgrade.",
+    "observed": {
+      "configured_route": "built-in",
+      "sent_route": "custom"
+    },
+    "provenance": "fixture"
+  },
+  {
+    "key": "403",
+    "symptom": "A selected GCP turn hung for more than two minutes with no response or terminal status.",
+    "observed": {},
+    "provenance": "limited"
+  },
+  {
+    "key": "405",
+    "symptom": "A local server test reported the session and active provider names explicitly disagreed on the first turn.",
+    "observed": {
+      "error": "provider mismatch"
+    },
+    "provenance": "fixture"
+  },
+  {
+    "key": "409",
+    "symptom": "Enabling Claude discovery did not publish the expected model aliases in the gateway catalog.",
+    "observed": {},
+    "provenance": "limited"
+  },
+  {
+    "key": "412",
+    "symptom": "The application's access policy blocked the local provider URL.",
+    "observed": {
+      "error": "private url blocked"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "417",
+    "symptom": "Provider discovery returned token limits and image capabilities. Imported models lost both.",
+    "observed": {
+      "provider_metadata": "limits and images",
+      "imported_metadata": "text only, limits absent"
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "418",
+    "symptom": "The catalog advertised 196,600 context tokens while the client showed 32,768.",
+    "observed": {
+      "provider_metadata": 196600,
+      "imported_metadata": 32768
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "424",
+    "symptom": "Work Chat surfaced a generic HTTP 400 without the underlying response or reproducible setup.",
+    "observed": {
+      "status": 400,
+      "error": "internal server error"
+    },
+    "provenance": "limited"
+  },
+  {
+    "key": "433",
+    "symptom": "A native-only provider could disappear from a UI that used an older configuration representation.",
+    "observed": {},
+    "provenance": "limited"
+  },
+  {
+    "key": "435",
+    "symptom": "The HTTP 401 explicitly said a reserved prefix sent requests to a built-in provider.",
+    "observed": {
+      "status": 401,
+      "error": "reserved provider prefix"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "502",
+    "symptom": "An intentionally revoked OpenRouter credential produced a 401 although the general health check passed.",
+    "observed": {
+      "status": 401,
+      "error": "user not found"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "512",
+    "symptom": "A generic 500 covered an ASCII encoding exception during header construction before the provider was contacted.",
+    "observed": {
+      "status": 500,
+      "error": "non-ascii header",
+      "sent": false,
+      "local_error": true
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "516",
+    "symptom": "NVIDIA NIM settings in the vault were followed by a missing-key error from the application router.",
+    "observed": {
+      "error": "missing key",
+      "configured_source": "vault",
+      "used_source": "none"
+    },
+    "provenance": "source"
+  },
+  {
+    "key": "525",
+    "symptom": "The OpenAI API described a conflict between function tools and reasoning on the chosen protocol.",
+    "observed": {
+      "error": "tools not supported with reasoning effort"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "532",
+    "symptom": "An embedding 401 coincided with stale dimensions. The local reproduction showed an empty captured key despite a late-loaded environment value.",
+    "observed": {
+      "status": 401,
+      "configured_source": "late environment",
+      "used_source": "empty import default"
+    },
+    "provenance": "fixture"
+  },
+  {
+    "key": "537",
+    "symptom": "The operator intended a custom endpoint. Logs showed a 401 at the default host. The UI had no custom URL field.",
+    "observed": {
+      "status": 401
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "551",
+    "symptom": "The extension reverted to a free account after restarting and reported exhausted credits despite a paid key setup.",
+    "observed": {
+      "error": "insufficient credit"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "553",
+    "symptom": "The launched CLI already warned that two credential variables were present.",
+    "observed": {
+      "error": "conflicting credential sources"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "572",
+    "symptom": "The coach displayed a generic error. Its server log contained the provider's 401.",
+    "observed": {
+      "status": 401
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "579",
+    "symptom": "Auto approval used a platform model while a separate assistant call used a personal provider.",
+    "observed": {},
+    "provenance": "limited"
+  }
+]

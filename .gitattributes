@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.whl binary
+*.png binary
+*.zip binary
+
+# Preserve the original byte-for-byte experiment files, including terminal blank lines.
+benchmark/frozen/*.py whitespace=-blank-at-eof
+benchmark/search.py whitespace=-blank-at-eof
+src/byok_watch/diagnose.py whitespace=-blank-at-eof

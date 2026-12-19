@@ -1,0 +1,689 @@
+[
+  {
+    "key": "103",
+    "issue": "https://github.com/kodustech/kodus-ai/issues/2267",
+    "opened": "2026-10-27",
+    "closed": "2026-11-02",
+    "reason_closed": "completed",
+    "comments_seen": 3,
+    "accepted": [
+      "options"
+    ],
+    "grade": "follow-up",
+    "reason": "The first rejection named a missing field. Later, disabling thinking silently stopped working. QA confirmed the fix preserved explicit off settings on later calls.",
+    "ref": "https://github.com/kodustech/kodus-ai/issues/2267#issuecomment-6580992108"
+  },
+  {
+    "key": "104",
+    "issue": "https://github.com/Maximilien-ai/clawmax/issues/308",
+    "opened": "2026-10-27",
+    "closed": "2026-11-17",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The validation request used the wrong query parameter shape. A maintainer identified the change and regression test. The error already named the field.",
+    "ref": "https://github.com/Maximilien-ai/clawmax/issues/308#issuecomment-6936227796"
+  },
+  {
+    "key": "106",
+    "issue": "https://github.com/logancyang/obsidian-copilot/issues/3837",
+    "opened": "2026-10-24",
+    "closed": "2026-11-09",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [
+      "handoff",
+      "credential_source"
+    ],
+    "grade": "follow-up",
+    "reason": "A provider environment variable overrode the saved key in the agent. The pass/fail contrast localizes the handoff. It cannot identify the exact environment variable.",
+    "ref": "https://github.com/logancyang/obsidian-copilot/pull/4148"
+  },
+  {
+    "key": "107",
+    "issue": "https://github.com/meisijiya/VidDigest-v1/issues/65",
+    "opened": "2026-10-23",
+    "closed": "2026-10-23",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "stream"
+    ],
+    "grade": "follow-up",
+    "reason": "The linked commit handles a final usage event without choices. Streaming content before the error points to finalization, despite the misleading key error.",
+    "ref": "https://github.com/meisijiya/VidDigest-v1/commit/4406d317de99d08245ca19af5dc3710f23860f7d"
+  },
+  {
+    "key": "114",
+    "issue": "https://github.com/saldanaj97/atlaris/issues/788",
+    "opened": "2026-10-20",
+    "closed": "2026-10-23",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "quota"
+    ],
+    "grade": "direct",
+    "reason": "The opening report differentiates free-tier capacity by model. The later tracker link provides no independent billing retest.",
+    "ref": "https://github.com/saldanaj97/atlaris/issues/788"
+  },
+  {
+    "key": "118",
+    "issue": "https://github.com/Sallyn0225/eidolon-sc/issues/117",
+    "opened": "2026-10-18",
+    "closed": "2026-10-18",
+    "reason_closed": "not_planned",
+    "comments_seen": 1,
+    "accepted": [
+      "network"
+    ],
+    "grade": "follow-up",
+    "reason": "The reporter restored connectivity by enabling the application proxy for BYOK traffic. The timeout already points to reachability.",
+    "ref": "https://github.com/Sallyn0225/eidolon-sc/issues/117#issuecomment-6249872492"
+  },
+  {
+    "key": "120",
+    "issue": "https://github.com/logancyang/obsidian-copilot/issues/3641",
+    "opened": "2026-10-16",
+    "closed": "2026-11-03",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "protocol",
+      "endpoint"
+    ],
+    "grade": "follow-up",
+    "reason": "The fix normalized provider base URLs for different SDKs. A comparison with and without the version suffix isolated the URL handling.",
+    "ref": "https://github.com/logancyang/obsidian-copilot/pull/4034"
+  },
+  {
+    "key": "123",
+    "issue": "https://github.com/nexu-io/open-design/issues/8687",
+    "opened": "2026-10-12",
+    "closed": "2026-11-22",
+    "reason_closed": "not_planned",
+    "comments_seen": 9,
+    "accepted": [
+      "protocol"
+    ],
+    "grade": "direct",
+    "reason": "The protocol comparison showed different behavior. A later capture confirmed a stream difference but could not reliably reproduce the tool stall. Count only as suggestive.",
+    "ref": "https://github.com/nexu-io/open-design/issues/8687#issuecomment-6124210593"
+  },
+  {
+    "key": "124",
+    "issue": "https://github.com/genspark-ai/genoffice/issues/1948",
+    "opened": "2026-10-11",
+    "closed": "2026-10-12",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "policy"
+    ],
+    "grade": "direct",
+    "reason": "The sign-in prompt points to application access. A repeat in another editor does not establish the internal cause.",
+    "ref": "https://github.com/genspark-ai/genoffice/issues/1948#issuecomment-6105955278"
+  },
+  {
+    "key": "126",
+    "issue": "https://github.com/microsoft/vscode/issues/340703",
+    "opened": "2026-10-09",
+    "closed": "2026-10-09",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [],
+    "grade": "uncertain",
+    "reason": "The follow-up explicitly excluded the reported MCP discovery problem from the scope of the fix.",
+    "ref": "https://github.com/microsoft/vscode/issues/340703#issuecomment-6090618460"
+  },
+  {
+    "key": "202",
+    "issue": "https://github.com/1jehuang/jcode/issues/2020",
+    "opened": "2026-10-30",
+    "closed": "2026-11-02",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "options"
+    ],
+    "grade": "follow-up",
+    "reason": "The release change preserved an explicit off value. The omitted field was identified in an existing code investigation, so this is a retrospective opportunity only.",
+    "ref": "https://github.com/1jehuang/jcode/issues/2020#issuecomment-6591078444"
+  },
+  {
+    "key": "203",
+    "issue": "https://github.com/openclaw/openclaw/issues/188585",
+    "opened": "2026-10-30",
+    "closed": "2026-10-30",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "request_size"
+    ],
+    "grade": "direct",
+    "reason": "A lower token ceiling restored responses in the opening report. The closure described timeout handling without independently validating the ceiling.",
+    "ref": "https://github.com/openclaw/openclaw/issues/188585#issuecomment-6529698681"
+  },
+  {
+    "key": "204",
+    "issue": "https://github.com/AienTech/dossier/issues/40",
+    "opened": "2026-10-30",
+    "closed": "2026-10-30",
+    "reason_closed": "completed",
+    "comments_seen": 3,
+    "accepted": [
+      "format"
+    ],
+    "grade": "follow-up",
+    "reason": "The release added schema instructions for cloud models. The original formatting error already localized the failing layer.",
+    "ref": "https://github.com/AienTech/dossier/issues/40#issuecomment-6547393962"
+  },
+  {
+    "key": "209",
+    "issue": "https://github.com/adityaongit/pulse-mobile/issues/33",
+    "opened": "2026-10-29",
+    "closed": "2026-12-05",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [],
+    "grade": "uncertain",
+    "reason": "The fix improved error display. The provider rejection was never established. A successful chat control cannot identify the missing requirement.",
+    "ref": "https://github.com/adityaongit/pulse-mobile/issues/33#issuecomment-7440291858"
+  },
+  {
+    "key": "210",
+    "issue": "https://github.com/ingelibre/ingetrazo/issues/1044",
+    "opened": "2026-10-29",
+    "closed": "2026-11-02",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [],
+    "grade": "uncertain",
+    "reason": "The reporter noted a working release but did not validate the proposed header fix.",
+    "ref": "https://github.com/ingelibre/ingetrazo/issues/1044#issuecomment-6577790781"
+  },
+  {
+    "key": "212",
+    "issue": "https://github.com/alexeyw/knotwork/issues/578",
+    "opened": "2026-10-28",
+    "closed": "2026-10-29",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "catalog",
+      "format"
+    ],
+    "grade": "follow-up",
+    "reason": "The parser required a model creation date. Both diagnoses direct the developer to the response parser. No incremental credit for the more specific wording.",
+    "ref": "https://github.com/alexeyw/knotwork/pull/580"
+  },
+  {
+    "key": "213",
+    "issue": "https://github.com/langgenius/dify-official-plugins/issues/4143",
+    "opened": "2026-10-28",
+    "closed": "2026-11-10",
+    "reason_closed": "completed",
+    "comments_seen": 5,
+    "accepted": [
+      "capability"
+    ],
+    "grade": "follow-up",
+    "reason": "The plugin fix restored the capability declaration. The original preflight error already named structured output.",
+    "ref": "https://github.com/langgenius/dify-official-plugins/pull/4146"
+  },
+  {
+    "key": "216",
+    "issue": "https://github.com/Maximilien-ai/clawmax/issues/337",
+    "opened": "2026-10-28",
+    "closed": "2026-11-17",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [
+      "route"
+    ],
+    "grade": "follow-up",
+    "reason": "The fix mapped equivalent provider prefixes into the allowed model reference. An ordinary policy warning does not identify the alias mismatch.",
+    "ref": "https://github.com/Maximilien-ai/clawmax/issues/337#issuecomment-6936226574"
+  },
+  {
+    "key": "217",
+    "issue": "https://github.com/TabularisDB/tabularis/issues/1323",
+    "opened": "2026-10-27",
+    "closed": "2026-11-09",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "auth"
+    ],
+    "grade": "direct",
+    "reason": "A dummy value removed the block on a keyless server. Credit the basic check for identifying a key-presence requirement. The internal cause remains unclear.",
+    "ref": "https://github.com/TabularisDB/tabularis/issues/1323"
+  },
+  {
+    "key": "222",
+    "issue": "https://github.com/DuarteSantos8/openGym/issues/804",
+    "opened": "2026-10-25",
+    "closed": "2026-11-03",
+    "reason_closed": "completed",
+    "comments_seen": 3,
+    "accepted": [],
+    "grade": "uncertain",
+    "reason": "The release changed the handling of reasoning options. The specific rejection on this device was not confirmed. A generic capability warning earns no point.",
+    "ref": "https://github.com/DuarteSantos8/openGym/pull/875"
+  },
+  {
+    "key": "301",
+    "issue": "https://github.com/MBombeck/HealthLog/issues/1304",
+    "opened": "2026-10-30",
+    "closed": "2026-10-31",
+    "reason_closed": "completed",
+    "comments_seen": 3,
+    "accepted": [
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The reporter confirmed a successful connection after the token-parameter fix. The original provider error already gave the replacement.",
+    "ref": "https://github.com/MBombeck/HealthLog/issues/1304#issuecomment-6539117764"
+  },
+  {
+    "key": "302",
+    "issue": "https://github.com/microsoft/simplechat/issues/1845",
+    "opened": "2026-10-27",
+    "closed": "2026-12-07",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [],
+    "grade": "uncertain",
+    "reason": "The product separated protocol and version controls. The customer-specific configuration and actual failure were never established.",
+    "ref": "https://github.com/microsoft/simplechat/pull/1852"
+  },
+  {
+    "key": "305",
+    "issue": "https://github.com/pydantic/pydantic-ai/issues/11242",
+    "opened": "2026-10-25",
+    "closed": "2026-10-26",
+    "reason_closed": "completed",
+    "comments_seen": 3,
+    "accepted": [
+      "stream"
+    ],
+    "grade": "follow-up",
+    "reason": "A separate review corroborated an error-mapping gap on the first event of an HTTP 200 stream. A quota warning alone misses why fallback failed. The reproduction used a mock.",
+    "ref": "https://github.com/pydantic/pydantic-ai/issues/11242#issuecomment-6406910128"
+  },
+  {
+    "key": "309",
+    "issue": "https://github.com/wiremuxhq/wiremux/issues/656",
+    "opened": "2026-10-16",
+    "closed": "2026-10-16",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "endpoint"
+    ],
+    "grade": "follow-up",
+    "reason": "The linked change corrects construction of the discovery URL. Give basic validation credit for the underlying catalog 404 in the reported scenario.",
+    "ref": "https://github.com/wiremuxhq/wiremux/pull/658"
+  },
+  {
+    "key": "311",
+    "issue": "https://github.com/Zoo-Code-Org/Zoo-Code/issues/2040",
+    "opened": "2026-10-13",
+    "closed": "2026-11-22",
+    "reason_closed": "completed",
+    "comments_seen": 3,
+    "accepted": [
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The provider named incompatible options. The reporter confirmed a working alternative provider configuration.",
+    "ref": "https://github.com/Zoo-Code-Org/Zoo-Code/issues/2040#issuecomment-6312838721"
+  },
+  {
+    "key": "312",
+    "issue": "https://github.com/ngocbh/yian/issues/466",
+    "opened": "2026-10-13",
+    "closed": "2026-10-13",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [
+      "route"
+    ],
+    "grade": "follow-up",
+    "reason": "The client selected an environment deployment over two pinned choices. A follow-up isolated the override and the change removed it. This is a constructor-level test.",
+    "ref": "https://github.com/ngocbh/yian/pull/522"
+  },
+  {
+    "key": "313",
+    "issue": "https://github.com/1jehuang/jcode/issues/1769",
+    "opened": "2026-10-08",
+    "closed": "2026-10-14",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "parameter"
+    ],
+    "grade": "direct",
+    "reason": "The service specified two supported alternatives. Triage discusses a protocol change without a verified deployment outcome.",
+    "ref": "https://github.com/1jehuang/jcode/issues/1769#issuecomment-6074048399"
+  },
+  {
+    "key": "320",
+    "issue": "https://github.com/lidge-jun/opencodex/issues/5705",
+    "opened": "2026-09-23",
+    "closed": "2026-09-24",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "A fix was linked for the overly long user field. The original response gave both the field and applicable length constraint.",
+    "ref": "https://github.com/lidge-jun/opencodex/issues/5705#issuecomment-5813098467"
+  },
+  {
+    "key": "325",
+    "issue": "https://github.com/mateaix/mateclaw/issues/640",
+    "opened": "2026-09-18",
+    "closed": "2026-12-01",
+    "reason_closed": "completed",
+    "comments_seen": 4,
+    "accepted": [
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The reporter retested after the token parameter change. Only the opening connection issue is scored, not the secondary chat complaint.",
+    "ref": "https://github.com/mateaix/mateclaw/issues/640#issuecomment-7304015399"
+  },
+  {
+    "key": "326",
+    "issue": "https://github.com/langfuse/langfuse/issues/17166",
+    "opened": "2026-09-08",
+    "closed": "2026-10-25",
+    "reason_closed": "not_planned",
+    "comments_seen": 2,
+    "accepted": [],
+    "grade": "uncertain",
+    "reason": "A rejected empty value surfaced after tools were enabled. Closure for inactivity gives no diagnosis for the origin of that value.",
+    "ref": "https://github.com/langfuse/langfuse/issues/17166#issuecomment-6392087691"
+  },
+  {
+    "key": "402",
+    "issue": "https://github.com/nesquena/hermes-webui/issues/8685",
+    "opened": "2026-10-31",
+    "closed": "2026-11-01",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "route"
+    ],
+    "grade": "follow-up",
+    "reason": "A release restored previous provider resolution. A local fixture had shown a built-in selection resolving to a custom destination. A separate residual issue was tracked.",
+    "ref": "https://github.com/nesquena/hermes-webui/pull/8695"
+  },
+  {
+    "key": "403",
+    "issue": "https://github.com/ChillingWombat/AntigravitySwissKnife/issues/431",
+    "opened": "2026-10-31",
+    "closed": "2026-10-31",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "stream"
+    ],
+    "grade": "follow-up",
+    "reason": "The release fixed terminal event handling for GCP failures. A hanging UI alone cannot determine where the event disappeared.",
+    "ref": "https://github.com/ChillingWombat/AntigravitySwissKnife/pull/463"
+  },
+  {
+    "key": "405",
+    "issue": "https://github.com/getpaseo/paseo/issues/8345",
+    "opened": "2026-10-31",
+    "closed": "2026-12-09",
+    "reason_closed": "not_planned",
+    "comments_seen": 2,
+    "accepted": [
+      "route"
+    ],
+    "grade": "direct",
+    "reason": "The error already contrasted two provider names in an isolated server test. The ticket closed without a new-version retest.",
+    "ref": "https://github.com/getpaseo/paseo/issues/8345#issuecomment-7297046756"
+  },
+  {
+    "key": "409",
+    "issue": "https://github.com/cheaper-inference/OmniRoute/issues/18517",
+    "opened": "2026-10-28",
+    "closed": "2026-11-04",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [
+      "catalog"
+    ],
+    "grade": "follow-up",
+    "reason": "A maintainer reproduced different lookup keys for enabling and publishing aliases. A missing name alone does not expose that discrepancy.",
+    "ref": "https://github.com/cheaper-inference/OmniRoute/issues/18517#issuecomment-6579344159"
+  },
+  {
+    "key": "412",
+    "issue": "https://github.com/R-Hruthvik/meridian-llmops/issues/120",
+    "opened": "2026-10-25",
+    "closed": "2026-10-25",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "policy"
+    ],
+    "grade": "follow-up",
+    "reason": "The follow-up confirmed the loopback policy is intentional. The original block already indicates where to look.",
+    "ref": "https://github.com/R-Hruthvik/meridian-llmops/issues/120#issuecomment-6395729674"
+  },
+  {
+    "key": "417",
+    "issue": "https://github.com/openchamber/openchamber/issues/5566",
+    "opened": "2026-10-24",
+    "closed": "2026-10-29",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [
+      "catalog"
+    ],
+    "grade": "follow-up",
+    "reason": "Discovery now recognizes additional field names for token limits and supported inputs. The comparison isolates metadata loss rather than a deficient provider.",
+    "ref": "https://github.com/openchamber/openchamber/pull/5571"
+  },
+  {
+    "key": "418",
+    "issue": "https://github.com/patriceckhart/zot/issues/250",
+    "opened": "2026-10-23",
+    "closed": "2026-10-23",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "catalog"
+    ],
+    "grade": "follow-up",
+    "reason": "The client discarded context length and used a default. The linked change reads the limit from discovery.",
+    "ref": "https://github.com/patriceckhart/zot/pull/251"
+  },
+  {
+    "key": "424",
+    "issue": "https://github.com/CherryHQ/cherry-studio/issues/22274",
+    "opened": "2026-10-21",
+    "closed": "2026-10-21",
+    "reason_closed": "not_planned",
+    "comments_seen": 2,
+    "accepted": [],
+    "grade": "uncertain",
+    "reason": "A nonspecific HTTP 400 lacked enough evidence to locate a failure. The closure excluded it from product work.",
+    "ref": "https://github.com/CherryHQ/cherry-studio/issues/22274#issuecomment-6315076447"
+  },
+  {
+    "key": "433",
+    "issue": "https://github.com/nesquena/hermes-webui/issues/8428",
+    "opened": "2026-10-20",
+    "closed": "2026-10-31",
+    "reason_closed": "completed",
+    "comments_seen": 3,
+    "accepted": [
+      "local"
+    ],
+    "grade": "follow-up",
+    "reason": "An isolated test confirmed an older configuration reader ignored a native-only mapping. No captured provider exchange demonstrates the cause.",
+    "ref": "https://github.com/nesquena/hermes-webui/issues/8428#issuecomment-6304847174"
+  },
+  {
+    "key": "435",
+    "issue": "https://github.com/cheaper-inference/OmniRoute/issues/17278",
+    "opened": "2026-10-20",
+    "closed": "2026-11-29",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [
+      "route"
+    ],
+    "grade": "follow-up",
+    "reason": "A built-in prefix shadowed a custom node. The error explained the collision despite its 401 status, so the basic validator gets credit.",
+    "ref": "https://github.com/cheaper-inference/OmniRoute/issues/17278#issuecomment-7253507529"
+  },
+  {
+    "key": "502",
+    "issue": "https://github.com/AutumnsGrove/nova/issues/53",
+    "opened": "2026-10-31",
+    "closed": "2026-11-06",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "auth"
+    ],
+    "grade": "follow-up",
+    "reason": "The revoked credential was rejected. The fix added an authenticated check. The previous health indicator was not a credential test.",
+    "ref": "https://github.com/AutumnsGrove/nova/issues/53#issuecomment-6682575675"
+  },
+  {
+    "key": "512",
+    "issue": "https://github.com/Arize-ai/phoenix/issues/17497",
+    "opened": "2026-10-31",
+    "closed": "2026-11-02",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [
+      "credential_format"
+    ],
+    "grade": "follow-up",
+    "reason": "The fix covers invalid header characters in credentials or other headers. The diagnostic target is header encoding, without assuming which field contained the character.",
+    "ref": "https://github.com/Arize-ai/phoenix/pull/17501"
+  },
+  {
+    "key": "516",
+    "issue": "https://github.com/oscarbol09/thesisforge/issues/26",
+    "opened": "2026-10-31",
+    "closed": "2026-12-10",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "credential_source"
+    ],
+    "grade": "follow-up",
+    "reason": "A router change added the missing NVIDIA provider lookup. The wrong credential source is visible in the original code analysis. Model prefix normalization was separate.",
+    "ref": "https://github.com/oscarbol09/thesisforge/pull/106"
+  },
+  {
+    "key": "525",
+    "issue": "https://github.com/Marco-Cricchio/moh/issues/1723",
+    "opened": "2026-10-30",
+    "closed": "2026-10-30",
+    "reason_closed": "completed",
+    "comments_seen": 2,
+    "accepted": [
+      "parameter"
+    ],
+    "grade": "follow-up",
+    "reason": "The shipped change supplied a compatible option when tools were present. The original API error identified the conflict.",
+    "ref": "https://github.com/Marco-Cricchio/moh/issues/1723#issuecomment-6522352121"
+  },
+  {
+    "key": "532",
+    "issue": "https://github.com/mnemosyne-oss/mnemosyne/issues/1282",
+    "opened": "2026-10-30",
+    "closed": "2026-11-21",
+    "reason_closed": "completed",
+    "comments_seen": 7,
+    "accepted": [
+      "credential_source"
+    ],
+    "grade": "follow-up",
+    "reason": "A reviewer reproduced configuration captured before environment loading. The reporter confirmed recovery with preloaded settings. The late-loading case had separate tracking.",
+    "ref": "https://github.com/mnemosyne-oss/mnemosyne/issues/1282#issuecomment-7058304222"
+  },
+  {
+    "key": "537",
+    "issue": "https://github.com/kelai141/dsh-mobile-apk/issues/944",
+    "opened": "2026-10-29",
+    "closed": "2026-10-29",
+    "reason_closed": "not_planned",
+    "comments_seen": 2,
+    "accepted": [
+      "route"
+    ],
+    "grade": "follow-up",
+    "reason": "The reporter later found the custom-provider form and made a successful request. The failing flow did not expose a machine-readable intended override, so neither validator earns credit.",
+    "ref": "https://github.com/kelai141/dsh-mobile-apk/issues/944#issuecomment-6508604981"
+  },
+  {
+    "key": "551",
+    "issue": "https://github.com/mistralai/mistral-vibe/issues/1361",
+    "opened": "2026-10-29",
+    "closed": "2026-10-29",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [],
+    "grade": "uncertain",
+    "reason": "The reporter found a cause but did not state it. The free-credit symptom does not establish why a paid key was ignored.",
+    "ref": "https://github.com/mistralai/mistral-vibe/issues/1361#issuecomment-6490381059"
+  },
+  {
+    "key": "553",
+    "issue": "https://github.com/CherryHQ/cherry-studio/issues/23029",
+    "opened": "2026-10-29",
+    "closed": "2026-10-29",
+    "reason_closed": "not_planned",
+    "comments_seen": 2,
+    "accepted": [
+      "credential_source"
+    ],
+    "grade": "direct",
+    "reason": "The CLI lists a credential-source conflict. A bot traced it, but no independent retest or corrective change was documented.",
+    "ref": "https://github.com/CherryHQ/cherry-studio/issues/23029#issuecomment-6485951862"
+  },
+  {
+    "key": "572",
+    "issue": "https://github.com/javon27/sim-racing-coach/issues/256",
+    "opened": "2026-10-28",
+    "closed": "2026-11-01",
+    "reason_closed": "completed",
+    "comments_seen": 1,
+    "accepted": [
+      "auth"
+    ],
+    "grade": "follow-up",
+    "reason": "The author linked an error-reporting fix. The existing 401 already localized the authentication failure.",
+    "ref": "https://github.com/javon27/sim-racing-coach/issues/256#issuecomment-6552417152"
+  },
+  {
+    "key": "579",
+    "issue": "https://github.com/makecindy/cindy/issues/7643",
+    "opened": "2026-10-28",
+    "closed": "2026-12-03",
+    "reason_closed": "not_planned",
+    "comments_seen": 2,
+    "accepted": [
+      "policy"
+    ],
+    "grade": "direct",
+    "reason": "Separate approval traffic appears consistent with product-level routing rules. Logs alone cannot establish whether this was the desired behavior.",
+    "ref": "https://github.com/makecindy/cindy/issues/7643#issuecomment-6463037280"
+  }
+]

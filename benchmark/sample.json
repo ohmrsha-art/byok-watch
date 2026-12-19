@@ -1,0 +1,352 @@
+{
+ "1002": {
+  "url": "https://github.com/elegantelefant/rumble/issues/217",
+  "opened": "2026-12-09",
+  "closed": "2026-12-10",
+  "reason": "completed",
+  "listed": 2
+ },
+ "1004": {
+  "url": "https://github.com/CommandCodeAI/desktop/issues/205",
+  "opened": "2026-12-05",
+  "closed": "2026-12-08",
+  "reason": "completed",
+  "listed": 2
+ },
+ "1015": {
+  "url": "https://github.com/simplexai-labs/linger/issues/426",
+  "opened": "2026-11-21",
+  "closed": "2026-11-22",
+  "reason": "completed",
+  "listed": 1
+ },
+ "1018": {
+  "url": "https://github.com/alaa157/caregiver-daily-notes/issues/729",
+  "opened": "2026-11-17",
+  "closed": "2026-11-17",
+  "reason": "completed",
+  "listed": 1
+ },
+ "1019": {
+  "url": "https://github.com/haxllo/nex/issues/218",
+  "opened": "2026-11-15",
+  "closed": "2026-11-16",
+  "reason": "completed",
+  "listed": 1
+ },
+ "1021": {
+  "url": "https://github.com/haxllo/nex/issues/189",
+  "opened": "2026-11-13",
+  "closed": "2026-11-14",
+  "reason": "not_planned",
+  "listed": 1
+ },
+ "1023": {
+  "url": "https://github.com/kodustech/kodus-ai/issues/2431",
+  "opened": "2026-11-06",
+  "closed": "2026-11-17",
+  "reason": "completed",
+  "listed": 1
+ },
+ "1024": {
+  "url": "https://github.com/kodustech/kodus-ai/issues/2430",
+  "opened": "2026-11-06",
+  "closed": "2026-11-17",
+  "reason": "completed",
+  "listed": 1
+ },
+ "1025": {
+  "url": "https://github.com/kodustech/kodus-ai/issues/2429",
+  "opened": "2026-11-06",
+  "closed": "2026-11-11",
+  "reason": "completed",
+  "listed": 1
+ },
+ "1535": {
+  "url": "https://github.com/microsoft/copilot-intellij-feedback/issues/1937",
+  "opened": "2026-07-23",
+  "closed": "2026-07-24",
+  "reason": "completed",
+  "listed": 5
+ },
+ "2004": {
+  "url": "https://github.com/langfuse/langfuse/issues/21992",
+  "opened": "2026-12-12",
+  "closed": "2026-12-14",
+  "reason": "completed",
+  "listed": 1
+ },
+ "2005": {
+  "url": "https://github.com/octopush-sh/octopush/issues/1578",
+  "opened": "2026-12-11",
+  "closed": "2026-12-12",
+  "reason": "completed",
+  "listed": 2
+ },
+ "2006": {
+  "url": "https://github.com/vastsa/PI-Desktop/issues/2865",
+  "opened": "2026-12-11",
+  "closed": "2026-12-11",
+  "reason": "not_planned",
+  "listed": 2
+ },
+ "2007": {
+  "url": "https://github.com/olivaresai/olivares/issues/326",
+  "opened": "2026-12-11",
+  "closed": "2026-12-18",
+  "reason": "completed",
+  "listed": 1
+ },
+ "2009": {
+  "url": "https://github.com/LanternOps/breeze/issues/13774",
+  "opened": "2026-12-10",
+  "closed": "2026-12-12",
+  "reason": "completed",
+  "listed": 1
+ },
+ "2010": {
+  "url": "https://github.com/adaptivemcp/agent/issues/140",
+  "opened": "2026-12-10",
+  "closed": "2026-12-12",
+  "reason": "completed",
+  "listed": 2
+ },
+ "2011": {
+  "url": "https://github.com/MntDew1031/fusion/issues/3",
+  "opened": "2026-12-10",
+  "closed": "2026-12-13",
+  "reason": "completed",
+  "listed": 4
+ },
+ "2012": {
+  "url": "https://github.com/haru/redmine_ai_helper/issues/596",
+  "opened": "2026-12-10",
+  "closed": "2026-12-12",
+  "reason": "completed",
+  "listed": 1
+ },
+ "2015": {
+  "url": "https://github.com/turtton/evorch/issues/1669",
+  "opened": "2026-12-09",
+  "closed": "2026-12-10",
+  "reason": "completed",
+  "listed": 1
+ },
+ "2017": {
+  "url": "https://github.com/getloopscale/loop-mem/issues/368",
+  "opened": "2026-12-09",
+  "closed": "2026-12-10",
+  "reason": "completed",
+  "listed": 3
+ },
+ "3002": {
+  "url": "https://github.com/AffluentMods/ZestSSH/issues/1",
+  "opened": "2026-12-09",
+  "closed": "2026-12-14",
+  "reason": "completed",
+  "listed": 4
+ },
+ "3005": {
+  "url": "https://github.com/Quantco/dataframely/issues/434",
+  "opened": "2026-12-02",
+  "closed": "2026-12-03",
+  "reason": "completed",
+  "listed": 2
+ },
+ "3006": {
+  "url": "https://github.com/businesscentralal/bc-origo-bifrost-language-models/issues/181",
+  "opened": "2026-11-30",
+  "closed": "2026-11-30",
+  "reason": "completed",
+  "listed": 1
+ },
+ "3010": {
+  "url": "https://github.com/BerriAI/litellm/issues/52644",
+  "opened": "2026-11-18",
+  "closed": "2026-11-23",
+  "reason": "completed",
+  "listed": 1
+ },
+ "3018": {
+  "url": "https://github.com/coder/coder/issues/31714",
+  "opened": "2026-11-03",
+  "closed": "2026-12-02",
+  "reason": "completed",
+  "listed": 1
+ },
+ "3573": {
+  "url": "https://github.com/openai/openai-java/issues/715",
+  "opened": "2026-04-07",
+  "closed": "2026-10-16",
+  "reason": "completed",
+  "listed": 1
+ },
+ "3575": {
+  "url": "https://github.com/backstage/community-plugins/issues/8402",
+  "opened": "2026-04-02",
+  "closed": "2026-05-08",
+  "reason": "completed",
+  "listed": 5
+ },
+ "3577": {
+  "url": "https://github.com/backstage/community-plugins/issues/8387",
+  "opened": "2026-04-01",
+  "closed": "2026-09-27",
+  "reason": "not_planned",
+  "listed": 8
+ },
+ "3578": {
+  "url": "https://github.com/langgenius/dify-official-plugins/issues/2808",
+  "opened": "2026-03-30",
+  "closed": "2026-04-15",
+  "reason": "completed",
+  "listed": 1
+ },
+ "3579": {
+  "url": "https://github.com/BerriAI/litellm/issues/24764",
+  "opened": "2026-03-29",
+  "closed": "2026-07-06",
+  "reason": "not_planned",
+  "listed": 1
+ },
+ "4001": {
+  "url": "https://github.com/openbot-hub/openbot/issues/29857",
+  "opened": "2026-12-12",
+  "closed": "2026-12-13",
+  "reason": "not_planned",
+  "listed": 1
+ },
+ "4002": {
+  "url": "https://github.com/Security-Society-at-LSU/omgui/issues/1221",
+  "opened": "2026-12-12",
+  "closed": "2026-12-12",
+  "reason": "completed",
+  "listed": 2
+ },
+ "4004": {
+  "url": "https://github.com/antigem/antigem/issues/291",
+  "opened": "2026-12-12",
+  "closed": "2026-12-12",
+  "reason": "completed",
+  "listed": 7
+ },
+ "4007": {
+  "url": "https://github.com/marcusquinn/aidevops/issues/42647",
+  "opened": "2026-12-11",
+  "closed": "2026-12-11",
+  "reason": "completed",
+  "listed": 6
+ },
+ "4009": {
+  "url": "https://github.com/marcusquinn/aidevops/issues/42627",
+  "opened": "2026-12-11",
+  "closed": "2026-12-11",
+  "reason": "completed",
+  "listed": 5
+ },
+ "4011": {
+  "url": "https://github.com/marcusquinn/aidevops/issues/42590",
+  "opened": "2026-12-10",
+  "closed": "2026-12-10",
+  "reason": "completed",
+  "listed": 5
+ },
+ "4014": {
+  "url": "https://github.com/EvolvingLMMs-Lab/the-harness/issues/616",
+  "opened": "2026-12-10",
+  "closed": "2026-12-10",
+  "reason": "completed",
+  "listed": 1
+ },
+ "4017": {
+  "url": "https://github.com/openbot-hub/openbot/issues/26092",
+  "opened": "2026-12-08",
+  "closed": "2026-12-10",
+  "reason": "completed",
+  "listed": 3
+ },
+ "4018": {
+  "url": "https://github.com/openai/codex/issues/66287",
+  "opened": "2026-12-08",
+  "closed": "2026-12-14",
+  "reason": "completed",
+  "listed": 1
+ },
+ "4019": {
+  "url": "https://github.com/openbot-hub/openbot/issues/25885",
+  "opened": "2026-12-08",
+  "closed": "2026-12-11",
+  "reason": "not_planned",
+  "listed": 2
+ },
+ "5002": {
+  "url": "https://github.com/LeonBerner/jidoka/issues/366",
+  "opened": "2026-12-12",
+  "closed": "2026-12-13",
+  "reason": "completed",
+  "listed": 3
+ },
+ "5004": {
+  "url": "https://github.com/openbot-hub/openbot/issues/29743",
+  "opened": "2026-12-12",
+  "closed": "2026-12-16",
+  "reason": "not_planned",
+  "listed": 2
+ },
+ "5006": {
+  "url": "https://github.com/yuga-hashimoto/and-code/issues/697",
+  "opened": "2026-12-12",
+  "closed": "2026-12-17",
+  "reason": "completed",
+  "listed": 13
+ },
+ "5013": {
+  "url": "https://github.com/hydra-db/selfgraph/issues/1252",
+  "opened": "2026-12-12",
+  "closed": "2026-12-12",
+  "reason": "completed",
+  "listed": 3
+ },
+ "5031": {
+  "url": "https://github.com/can1357/oh-my-pi/issues/22594",
+  "opened": "2026-12-11",
+  "closed": "2026-12-11",
+  "reason": "completed",
+  "listed": 3
+ },
+ "5037": {
+  "url": "https://github.com/burakdede/aisw/issues/305",
+  "opened": "2026-12-11",
+  "closed": "2026-12-11",
+  "reason": "completed",
+  "listed": 4
+ },
+ "5043": {
+  "url": "https://github.com/burakdede/aisw/issues/297",
+  "opened": "2026-12-11",
+  "closed": "2026-12-11",
+  "reason": "completed",
+  "listed": 9
+ },
+ "5069": {
+  "url": "https://github.com/echohello-dev/opengateway/issues/85",
+  "opened": "2026-12-10",
+  "closed": "2026-12-10",
+  "reason": "completed",
+  "listed": 1
+ },
+ "5080": {
+  "url": "https://github.com/Hal0ai/hal0/issues/4598",
+  "opened": "2026-12-09",
+  "closed": "2026-12-10",
+  "reason": "completed",
+  "listed": 1
+ },
+ "5083": {
+  "url": "https://github.com/getloopscale/loopzero/issues/49",
+  "opened": "2026-12-09",
+  "closed": "2026-12-09",
+  "reason": "completed",
+  "listed": 1
+ }
+}

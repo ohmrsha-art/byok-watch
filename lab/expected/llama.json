@@ -1,0 +1,15 @@
+{
+  "engine": "llama-server",
+  "model_sha256": "66967fbece6dbe97886593fdbb73589584927e29119ec31f08090732d1861739",
+  "statuses": [
+    200,
+    200,
+    401,
+    200
+  ],
+  "alerts": [
+    "credential_source",
+    "auth"
+  ],
+  "restored_clean": true
+}

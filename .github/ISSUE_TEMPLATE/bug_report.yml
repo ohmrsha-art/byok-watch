@@ -1,0 +1,29 @@
+name: Diagnostic or integration issue
+description: Report an unexpected finding, missing alert or changed client behavior.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use dummy keys and synthetic input. Do not include live headers, prompts or customer logs.
+        For sensitive issues, follow SECURITY.md.
+  - type: input
+    id: versions
+    attributes:
+      label: Python, HTTPX and BYOK Watch versions
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include the relevant settings, client setup and steps using an in-memory or loopback provider.
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual behavior
+      description: Include the finding code or mention if no finding was emitted.
+    validations:
+      required: true

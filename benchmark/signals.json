@@ -1,0 +1,439 @@
+[
+  {
+    "key": "1002",
+    "symptom": "Rumble offered Claude in BYOK settings. The code audit found that selection used the OpenAI destination.",
+    "observed": {
+      "configured_route": "Anthropic",
+      "sent_route": "OpenAI"
+    },
+    "provenance": "source"
+  },
+  {
+    "key": "1004",
+    "symptom": "Four configured providers appeared in settings but none of their models appeared in the chat picker.",
+    "observed": {},
+    "provenance": "limited"
+  },
+  {
+    "key": "1015",
+    "symptom": "After the provider recovered, the local gateway still refused connections until the desktop app restarted.",
+    "observed": {
+      "error": "connection refused"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "1018",
+    "symptom": "The test service reduced a detailed result to a boolean and its controller returned the same generic unavailable code for failures.",
+    "observed": {
+      "provider_output": "failure with reason",
+      "displayed_output": "unavailable"
+    },
+    "provenance": "source"
+  },
+  {
+    "key": "1019",
+    "symptom": "The compatible chat path ignored the output length stop and treated partial content as a completed answer.",
+    "observed": {
+      "provider_output": "length stop",
+      "displayed_output": "complete"
+    },
+    "provenance": "source"
+  },
+  {
+    "key": "1021",
+    "symptom": "The provider save appeared successful. The selected key and model were missing after restart or another instance.",
+    "observed": {},
+    "provenance": "limited"
+  },
+  {
+    "key": "1023",
+    "symptom": "Searching for a model not present in the list hid the manual entry action. Clearing the key exposed a text field.",
+    "observed": {},
+    "provenance": "limited"
+  },
+  {
+    "key": "1024",
+    "symptom": "Together returned a bare array containing 270 models. The application's list was empty with no error.",
+    "observed": {
+      "provider_metadata": 270,
+      "imported_metadata": 0
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "1025",
+    "symptom": "A review call failed because the provider found an unpaired surrogate in a message field. A captured input showed a partial emoji.",
+    "observed": {
+      "error": "invalid field messages content, unpaired surrogate"
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "1535",
+    "symptom": "A built-in provider preset gave model-not-found. A direct model list included it and a custom Messages URL succeeded with the same key.",
+    "observed": {
+      "status": 404,
+      "error": "model not found",
+      "same_request_changed_only": "endpoint",
+      "alternate_ok": true
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "2004",
+    "symptom": "Worker logs showed no final answer after the reasoning budget was consumed. The code investigation found an explicit off setting dropped in serialization.",
+    "observed": {
+      "error": "no output generated",
+      "configured_option": "reasoning none",
+      "sent_option": "absent"
+    },
+    "provenance": "source"
+  },
+  {
+    "key": "2005",
+    "symptom": "The gateway adapter forces a tool choice for Claude models reported to reject it with HTTP 400.",
+    "observed": {
+      "status": 400
+    },
+    "provenance": "source"
+  },
+  {
+    "key": "2006",
+    "symptom": "Continuing after a failed tool turn created a repeating rejection. A new session worked. The report describes an invalid message sequence.",
+    "observed": {},
+    "provenance": "limited"
+  },
+  {
+    "key": "2007",
+    "symptom": "Session launch returned a 502. The provider received no request and the local journal showed a lost lease.",
+    "observed": {
+      "status": 502,
+      "error": "session launch refused",
+      "sent": false,
+      "local_error": true
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "2009",
+    "symptom": "OpenAI rejected a legacy token limit field during provider verification and named the replacement.",
+    "observed": {
+      "status": 400,
+      "error": "unsupported parameter max_tokens"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "2010",
+    "symptom": "A keyless model was listed as available. Building the first call against a stub produced a missing-key exception.",
+    "observed": {
+      "error": "missing key",
+      "sent": false,
+      "local_error": true
+    },
+    "provenance": "fixture"
+  },
+  {
+    "key": "2011",
+    "symptom": "Plain chat worked. Adding project tools on affected endpoints resulted in a generic HTTP 400.",
+    "observed": {
+      "status": 400,
+      "simple_call_ok": true,
+      "feature_failed": "project tools"
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "2012",
+    "symptom": "The upgraded adapter used Responses for servers that only supported Chat Completions. No alternate test was reported.",
+    "observed": {},
+    "provenance": "limited"
+  },
+  {
+    "key": "2015",
+    "symptom": "The model rejected a function schema with a forbidden top-level composition keyword. Calls without tools worked.",
+    "observed": {
+      "status": 400,
+      "error": "invalid field in function schema",
+      "simple_call_ok": true,
+      "feature_failed": "tools"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "2017",
+    "symptom": "The reflection operation failed. A direct system-only request lacked required user content. Adding a user turn succeeded.",
+    "observed": {
+      "status": 400,
+      "error": "missing required content"
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "3002",
+    "symptom": "The first Azure message failed because tools were incompatible with the reasoning option on this route.",
+    "observed": {
+      "status": 400,
+      "error": "tools not supported with reasoning effort"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "3005",
+    "symptom": "A strict output schema with extreme floating-point bounds produced a server error on Azure.",
+    "observed": {
+      "status": 500
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "3006",
+    "symptom": "Azure Responses rejected a messages field and advised sending input instead.",
+    "observed": {
+      "status": 400,
+      "error": "unsupported parameter messages"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "3010",
+    "symptom": "An Azure passthrough URL produced a server error when a model name collided with an OpenAI router group. The proxy tried to resolve the other provider.",
+    "observed": {
+      "status": 500,
+      "error": "provider openai not found",
+      "configured_route": "azure",
+      "sent_route": "openai"
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "3018",
+    "symptom": "The Azure error explicitly rejected the old output token parameter and named its replacement.",
+    "observed": {
+      "error": "unsupported parameter max_tokens"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "3573",
+    "symptom": "Azure returned HTTP 431 on Java SDK requests containing additional telemetry headers.",
+    "observed": {
+      "status": 431
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "3575",
+    "symptom": "A newer Azure model rejected the token parameter accepted by an older model.",
+    "observed": {
+      "status": 400,
+      "error": "unsupported parameter max_tokens"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "3577",
+    "symptom": "The Azure deployment URL returned 404 on the plugin chat path. The reporter suspected an absent version query.",
+    "observed": {
+      "status": 404,
+      "error": "resource not found"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "3578",
+    "symptom": "Azure rejected a knowledge workflow with an unsupported data type. The code investigation described a document converted into empty message content.",
+    "observed": {
+      "error": "unsupported data type"
+    },
+    "provenance": "source"
+  },
+  {
+    "key": "3579",
+    "symptom": "After a Bedrock timeout, Azure rejected the fallback because tool choice arrived without the originally supplied tools. The change was attributed to shared request state.",
+    "observed": {
+      "status": 400,
+      "error": "missing required tools with tool choice",
+      "configured_option": "tools and tool choice",
+      "sent_option": "tool choice only"
+    },
+    "provenance": "source"
+  },
+  {
+    "key": "4001",
+    "symptom": "Custom model IDs entered with an initial at sign appeared rewritten or truncated in the model list.",
+    "observed": {
+      "provider_metadata": "original ID with at sign",
+      "imported_metadata": "encoded or truncated ID"
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "4002",
+    "symptom": "Local settings lacked an authentication input. Saving a custom model triggered a required-key validation message.",
+    "observed": {
+      "error": "key required",
+      "sent": false,
+      "local_error": true
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "4004",
+    "symptom": "Two provider logs showed the model default reasoning effort rather than the selection in the chat controls.",
+    "observed": {
+      "configured_option": "medium",
+      "sent_option": "extra high"
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "4007",
+    "symptom": "The model worked directly but failed a headless launch check. Source inspection found the isolated configuration omitted the custom provider.",
+    "observed": {
+      "error": "model unavailable",
+      "configured_route": "custom endpoint",
+      "sent_route": "missing in isolated client"
+    },
+    "provenance": "source"
+  },
+  {
+    "key": "4009",
+    "symptom": "A configured local primary was selected on one path. The availability check complained of a missing key and a tier-specific path selected a cloud fallback.",
+    "observed": {
+      "error": "missing key",
+      "configured_route": "local",
+      "sent_route": "cloud"
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "4011",
+    "symptom": "The migration dry run reported no custom providers despite a definition in a JSONC configuration file.",
+    "observed": {},
+    "provenance": "limited"
+  },
+  {
+    "key": "4014",
+    "symptom": "The UI waited until generation finished on a custom provider. Source inspection showed streaming was off by default with no way to set it.",
+    "observed": {},
+    "provenance": "source"
+  },
+  {
+    "key": "4017",
+    "symptom": "A compatible configuration used Messages and returned 404. Changing the provider ID restored Chat Completions.",
+    "observed": {
+      "status": 404,
+      "configured_route": "chat completions",
+      "sent_route": "messages"
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "4018",
+    "symptom": "The gateway catalog alternated between a successful but incomplete response and a 403. The available choices changed between sessions.",
+    "observed": {
+      "status": 403,
+      "error": "forbidden"
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "4019",
+    "symptom": "The application reported refusal by a custom endpoint. Direct chat succeeded with a separately held key. Credential parity was unknown.",
+    "observed": {},
+    "provenance": "limited"
+  },
+  {
+    "key": "5002",
+    "symptom": "A prior app-server test sent no credentials before login. The issue explicitly said the current exec path had not been tested.",
+    "observed": {},
+    "provenance": "limited"
+  },
+  {
+    "key": "5004",
+    "symptom": "A routine stopped on the primary model's insufficient balance message despite configured backup models.",
+    "observed": {
+      "error": "insufficient credit"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "5006",
+    "symptom": "Free usage limits continued to appear after a personal key was added. The effective credential was not measured.",
+    "observed": {
+      "error": "quota reached"
+    },
+    "provenance": "message"
+  },
+  {
+    "key": "5013",
+    "symptom": "A command-line credential was supplied, but the command reported a missing key from a separately named environment variable.",
+    "observed": {
+      "error": "missing key",
+      "configured_source": "explicit argument",
+      "used_source": "environment reference"
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "5031",
+    "symptom": "The image chain named an image model, while the error from Responses named an incompatible search model.",
+    "observed": {
+      "status": 400,
+      "error": "model not supported with Responses",
+      "configured_route": "image model",
+      "sent_route": "search model"
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "5037",
+    "symptom": "An offline profile with a stored API key showed no active authentication. A direct environment setting was recognized by the same CLI.",
+    "observed": {
+      "configured_source": "profile key",
+      "used_source": "none"
+    },
+    "provenance": "fixture"
+  },
+  {
+    "key": "5043",
+    "symptom": "An isolated status check classified a saved API key as a subscription login. A different field produced API-key mode.",
+    "observed": {
+      "configured_source": "api key",
+      "used_source": "subscription login"
+    },
+    "provenance": "fixture"
+  },
+  {
+    "key": "5069",
+    "symptom": "A missing provider key yielded a configuration error through one server and a generic 502 through a second bridge.",
+    "observed": {
+      "status": 502,
+      "error": "missing key"
+    },
+    "provenance": "paired"
+  },
+  {
+    "key": "5080",
+    "symptom": "Inference worked but two model discovery paths returned forbidden responses with the profile key.",
+    "observed": {
+      "status": 403,
+      "error": "forbidden",
+      "simple_call_ok": true,
+      "feature_failed": "discovery"
+    },
+    "provenance": "wire"
+  },
+  {
+    "key": "5083",
+    "symptom": "Controlled rotations showed that open chats kept the earlier key even after a successful reload notice. New chats used the replacement.",
+    "observed": {
+      "status": 401,
+      "configured_source": "rotated value",
+      "used_source": "previous value"
+    },
+    "provenance": "paired"
+  }
+]

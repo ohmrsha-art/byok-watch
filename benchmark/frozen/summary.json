@@ -1,0 +1,138 @@
+{
+  "issues": 50,
+  "repositories": 44,
+  "comments_read": 101,
+  "follow_up": {
+    "cases": 33,
+    "basic": 16,
+    "cheap": 21,
+    "richer": 29,
+    "outcomes": {
+      "Richer only": 13,
+      "Both": 16,
+      "Neither": 4
+    }
+  },
+  "opening_evidence_only": {
+    "cases": 9,
+    "basic": 6,
+    "cheap": 6,
+    "richer": 8,
+    "outcomes": {
+      "Both": 6,
+      "Richer only": 2,
+      "Neither": 1
+    }
+  },
+  "unresolved": {
+    "cases": 8,
+    "basic": 0,
+    "cheap": 0,
+    "richer": 0,
+    "outcomes": {
+      "Unresolved": 8
+    }
+  },
+  "all": {
+    "cases": 50,
+    "basic": 22,
+    "cheap": 27,
+    "richer": 37,
+    "outcomes": {
+      "Richer only": 15,
+      "Both": 22,
+      "Unresolved": 8,
+      "Neither": 5
+    }
+  },
+  "by_search": {
+    "BYOK": {
+      "cases": 6,
+      "basic": 2,
+      "cheap": 2,
+      "richer": 6,
+      "outcomes": {
+        "Richer only": 4,
+        "Both": 2
+      }
+    },
+    "OpenAI-compatible": {
+      "cases": 5,
+      "basic": 3,
+      "cheap": 4,
+      "richer": 5,
+      "outcomes": {
+        "Richer only": 2,
+        "Both": 3
+      }
+    },
+    "Azure": {
+      "cases": 7,
+      "basic": 5,
+      "cheap": 6,
+      "richer": 7,
+      "outcomes": {
+        "Both": 5,
+        "Richer only": 2
+      }
+    },
+    "custom-provider": {
+      "cases": 8,
+      "basic": 2,
+      "cheap": 5,
+      "richer": 5,
+      "outcomes": {
+        "Richer only": 3,
+        "Neither": 3,
+        "Both": 2
+      }
+    },
+    "API-key": {
+      "cases": 7,
+      "basic": 4,
+      "cheap": 4,
+      "richer": 6,
+      "outcomes": {
+        "Both": 4,
+        "Richer only": 2,
+        "Neither": 1
+      }
+    }
+  },
+  "incremental_follow_up": [
+    "103",
+    "106",
+    "107",
+    "120",
+    "202",
+    "216",
+    "305",
+    "312",
+    "402",
+    "417",
+    "418",
+    "516",
+    "532"
+  ],
+  "incremental_observed": [
+    "103",
+    "106",
+    "107",
+    "120",
+    "216",
+    "417",
+    "418"
+  ],
+  "observed_still_incremental_over_cheap": [
+    "103",
+    "106",
+    "107",
+    "120"
+  ],
+  "observed_basic_abstained": [
+    "120",
+    "417",
+    "418"
+  ],
+  "changed_advice": 19
+}

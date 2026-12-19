@@ -1,0 +1,619 @@
+{
+  "pilot": {
+    "n": 50,
+    "repositories": 44,
+    "follow_up": {
+      "n": 33,
+      "matches": {
+        "basic": 16,
+        "cheap": 21,
+        "richer": 29
+      },
+      "versus": {
+        "basic": {
+          "wins": [
+            "103",
+            "106",
+            "107",
+            "120",
+            "202",
+            "216",
+            "305",
+            "312",
+            "402",
+            "417",
+            "418",
+            "516",
+            "532"
+          ],
+          "losses": [],
+          "net": 13
+        },
+        "cheap": {
+          "wins": [
+            "103",
+            "106",
+            "107",
+            "120",
+            "202",
+            "305",
+            "516",
+            "532"
+          ],
+          "losses": [],
+          "net": 8
+        }
+      }
+    },
+    "reported_behavior": {
+      "n": 26,
+      "matches": {
+        "basic": 15,
+        "cheap": 18,
+        "richer": 22
+      },
+      "versus": {
+        "basic": {
+          "wins": [
+            "103",
+            "106",
+            "107",
+            "120",
+            "216",
+            "417",
+            "418"
+          ],
+          "losses": [],
+          "net": 7
+        },
+        "cheap": {
+          "wins": [
+            "103",
+            "106",
+            "107",
+            "120"
+          ],
+          "losses": [],
+          "net": 4
+        }
+      }
+    },
+    "nested": [
+      13,
+      7,
+      4
+    ],
+    "beyond_cheap": [
+      "103",
+      "106",
+      "107",
+      "120"
+    ],
+    "beyond_cheap_basic_abstained": [
+      "120"
+    ],
+    "beyond_cheap_retained_with_host_rules_off": [
+      "107",
+      "120"
+    ],
+    "host_off_vs_basic_on_reported_behavior": {
+      "gains": [
+        "107",
+        "120"
+      ],
+      "losses": []
+    }
+  },
+  "holdout": {
+    "n": 50,
+    "repositories": 39,
+    "follow_up": {
+      "n": 42,
+      "matches": {
+        "basic": 13,
+        "cheap": 19,
+        "richer": 29
+      },
+      "versus": {
+        "basic": {
+          "wins": [
+            "1002",
+            "1018",
+            "1019",
+            "1024",
+            "2004",
+            "2007",
+            "2011",
+            "3010",
+            "4004",
+            "4007",
+            "4009",
+            "5013",
+            "5031",
+            "5037",
+            "5043",
+            "5083"
+          ],
+          "losses": [],
+          "net": 16
+        },
+        "cheap": {
+          "wins": [
+            "1018",
+            "1019",
+            "2004",
+            "2007",
+            "2011",
+            "4004",
+            "5013",
+            "5037",
+            "5043",
+            "5083"
+          ],
+          "losses": [],
+          "net": 10
+        }
+      }
+    },
+    "reported_behavior": {
+      "n": 31,
+      "matches": {
+        "basic": 12,
+        "cheap": 16,
+        "richer": 21
+      },
+      "versus": {
+        "basic": {
+          "wins": [
+            "1024",
+            "2007",
+            "2011",
+            "3010",
+            "4004",
+            "4009",
+            "5013",
+            "5031",
+            "5083"
+          ],
+          "losses": [],
+          "net": 9
+        },
+        "cheap": {
+          "wins": [
+            "2007",
+            "2011",
+            "4004",
+            "5013",
+            "5083"
+          ],
+          "losses": [],
+          "net": 5
+        }
+      }
+    },
+    "nested": [
+      16,
+      9,
+      5
+    ],
+    "beyond_cheap": [
+      "2007",
+      "2011",
+      "4004",
+      "5013",
+      "5083"
+    ],
+    "beyond_cheap_basic_abstained": [
+      "2007",
+      "2011",
+      "4004"
+    ],
+    "beyond_cheap_retained_with_host_rules_off": [
+      "2011"
+    ],
+    "host_off_vs_basic_on_reported_behavior": {
+      "gains": [
+        "2011"
+      ],
+      "losses": []
+    }
+  },
+  "after_october": {
+    "n": 44,
+    "repositories": 35,
+    "follow_up": {
+      "n": 39,
+      "matches": {
+        "basic": 12,
+        "cheap": 18,
+        "richer": 28
+      },
+      "versus": {
+        "basic": {
+          "wins": [
+            "1002",
+            "1018",
+            "1019",
+            "1024",
+            "2004",
+            "2007",
+            "2011",
+            "3010",
+            "4004",
+            "4007",
+            "4009",
+            "5013",
+            "5031",
+            "5037",
+            "5043",
+            "5083"
+          ],
+          "losses": [],
+          "net": 16
+        },
+        "cheap": {
+          "wins": [
+            "1018",
+            "1019",
+            "2004",
+            "2007",
+            "2011",
+            "4004",
+            "5013",
+            "5037",
+            "5043",
+            "5083"
+          ],
+          "losses": [],
+          "net": 10
+        }
+      }
+    },
+    "reported_behavior": {
+      "n": 29,
+      "matches": {
+        "basic": 11,
+        "cheap": 15,
+        "richer": 20
+      },
+      "versus": {
+        "basic": {
+          "wins": [
+            "1024",
+            "2007",
+            "2011",
+            "3010",
+            "4004",
+            "4009",
+            "5013",
+            "5031",
+            "5083"
+          ],
+          "losses": [],
+          "net": 9
+        },
+        "cheap": {
+          "wins": [
+            "2007",
+            "2011",
+            "4004",
+            "5013",
+            "5083"
+          ],
+          "losses": [],
+          "net": 5
+        }
+      }
+    },
+    "nested": [
+      16,
+      9,
+      5
+    ],
+    "beyond_cheap": [
+      "2007",
+      "2011",
+      "4004",
+      "5013",
+      "5083"
+    ],
+    "beyond_cheap_basic_abstained": [
+      "2007",
+      "2011",
+      "4004"
+    ],
+    "beyond_cheap_retained_with_host_rules_off": [
+      "2011"
+    ],
+    "host_off_vs_basic_on_reported_behavior": {
+      "gains": [
+        "2011"
+      ],
+      "losses": []
+    }
+  },
+  "outside_pilot_repos": {
+    "n": 45,
+    "repositories": 36,
+    "follow_up": {
+      "n": 37,
+      "matches": {
+        "basic": 12,
+        "cheap": 17,
+        "richer": 26
+      },
+      "versus": {
+        "basic": {
+          "wins": [
+            "1002",
+            "1018",
+            "1019",
+            "2007",
+            "2011",
+            "3010",
+            "4004",
+            "4007",
+            "4009",
+            "5013",
+            "5031",
+            "5037",
+            "5043",
+            "5083"
+          ],
+          "losses": [],
+          "net": 14
+        },
+        "cheap": {
+          "wins": [
+            "1018",
+            "1019",
+            "2007",
+            "2011",
+            "4004",
+            "5013",
+            "5037",
+            "5043",
+            "5083"
+          ],
+          "losses": [],
+          "net": 9
+        }
+      }
+    },
+    "reported_behavior": {
+      "n": 28,
+      "matches": {
+        "basic": 11,
+        "cheap": 14,
+        "richer": 19
+      },
+      "versus": {
+        "basic": {
+          "wins": [
+            "2007",
+            "2011",
+            "3010",
+            "4004",
+            "4009",
+            "5013",
+            "5031",
+            "5083"
+          ],
+          "losses": [],
+          "net": 8
+        },
+        "cheap": {
+          "wins": [
+            "2007",
+            "2011",
+            "4004",
+            "5013",
+            "5083"
+          ],
+          "losses": [],
+          "net": 5
+        }
+      }
+    },
+    "nested": [
+      14,
+      8,
+      5
+    ],
+    "beyond_cheap": [
+      "2007",
+      "2011",
+      "4004",
+      "5013",
+      "5083"
+    ],
+    "beyond_cheap_basic_abstained": [
+      "2007",
+      "2011",
+      "4004"
+    ],
+    "beyond_cheap_retained_with_host_rules_off": [
+      "2011"
+    ],
+    "host_off_vs_basic_on_reported_behavior": {
+      "gains": [
+        "2011"
+      ],
+      "losses": []
+    }
+  },
+  "first_per_repo_in_draw_order": {
+    "n": 39,
+    "repositories": 39,
+    "follow_up": {
+      "n": 35,
+      "matches": {
+        "basic": 11,
+        "cheap": 15,
+        "richer": 24
+      },
+      "versus": {
+        "basic": {
+          "wins": [
+            "1002",
+            "1018",
+            "1019",
+            "2004",
+            "2007",
+            "2011",
+            "3010",
+            "4004",
+            "4007",
+            "5013",
+            "5031",
+            "5037",
+            "5083"
+          ],
+          "losses": [],
+          "net": 13
+        },
+        "cheap": {
+          "wins": [
+            "1018",
+            "1019",
+            "2004",
+            "2007",
+            "2011",
+            "4004",
+            "5013",
+            "5037",
+            "5083"
+          ],
+          "losses": [],
+          "net": 9
+        }
+      }
+    },
+    "reported_behavior": {
+      "n": 25,
+      "matches": {
+        "basic": 10,
+        "cheap": 12,
+        "richer": 17
+      },
+      "versus": {
+        "basic": {
+          "wins": [
+            "2007",
+            "2011",
+            "3010",
+            "4004",
+            "5013",
+            "5031",
+            "5083"
+          ],
+          "losses": [],
+          "net": 7
+        },
+        "cheap": {
+          "wins": [
+            "2007",
+            "2011",
+            "4004",
+            "5013",
+            "5083"
+          ],
+          "losses": [],
+          "net": 5
+        }
+      }
+    },
+    "nested": [
+      13,
+      7,
+      5
+    ],
+    "beyond_cheap": [
+      "2007",
+      "2011",
+      "4004",
+      "5013",
+      "5083"
+    ],
+    "beyond_cheap_basic_abstained": [
+      "2007",
+      "2011",
+      "4004"
+    ],
+    "beyond_cheap_retained_with_host_rules_off": [
+      "2011"
+    ],
+    "host_off_vs_basic_on_reported_behavior": {
+      "gains": [
+        "2011"
+      ],
+      "losses": []
+    }
+  },
+  "literal_byok": {
+    "n": 10,
+    "repositories": 7,
+    "follow_up": {
+      "n": 8,
+      "matches": {
+        "basic": 2,
+        "cheap": 4,
+        "richer": 6
+      },
+      "versus": {
+        "basic": {
+          "wins": [
+            "1002",
+            "1018",
+            "1019",
+            "1024"
+          ],
+          "losses": [],
+          "net": 4
+        },
+        "cheap": {
+          "wins": [
+            "1018",
+            "1019"
+          ],
+          "losses": [],
+          "net": 2
+        }
+      }
+    },
+    "reported_behavior": {
+      "n": 5,
+      "matches": {
+        "basic": 2,
+        "cheap": 3,
+        "richer": 3
+      },
+      "versus": {
+        "basic": {
+          "wins": [
+            "1024"
+          ],
+          "losses": [],
+          "net": 1
+        },
+        "cheap": {
+          "wins": [],
+          "losses": [],
+          "net": 0
+        }
+      }
+    },
+    "nested": [
+      4,
+      1,
+      0
+    ],
+    "beyond_cheap": [],
+    "beyond_cheap_basic_abstained": [],
+    "beyond_cheap_retained_with_host_rules_off": [],
+    "host_off_vs_basic_on_reported_behavior": {
+      "gains": [],
+      "losses": []
+    }
+  }
+}

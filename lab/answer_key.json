@@ -1,0 +1,77 @@
+[
+  {
+    "key": "103",
+    "issue": "https://github.com/kodustech/kodus-ai/issues/2267",
+    "ref": "https://github.com/kodustech/kodus-ai/issues/2267#issuecomment-6580992108",
+    "accepted": [
+      "options"
+    ]
+  },
+  {
+    "key": "106",
+    "issue": "https://github.com/logancyang/obsidian-copilot/issues/3837",
+    "ref": "https://github.com/logancyang/obsidian-copilot/pull/4148",
+    "accepted": [
+      "handoff",
+      "credential_source"
+    ]
+  },
+  {
+    "key": "107",
+    "issue": "https://github.com/meisijiya/VidDigest-v1/issues/65",
+    "ref": "https://github.com/meisijiya/VidDigest-v1/commit/4406d317de99d08245ca19af5dc3710f23860f7d",
+    "accepted": [
+      "stream"
+    ]
+  },
+  {
+    "key": "120",
+    "issue": "https://github.com/logancyang/obsidian-copilot/issues/3641",
+    "ref": "https://github.com/logancyang/obsidian-copilot/pull/4034",
+    "accepted": [
+      "protocol",
+      "endpoint"
+    ]
+  },
+  {
+    "key": "2007",
+    "issue": "https://github.com/olivaresai/olivares/issues/326",
+    "ref": "https://github.com/olivaresai/olivares/issues/326",
+    "accepted": [
+      "local"
+    ]
+  },
+  {
+    "key": "2011",
+    "issue": "https://github.com/MntDew1031/fusion/issues/3",
+    "ref": "https://github.com/MntDew1031/fusion/issues/3#issuecomment-7631575949",
+    "accepted": [
+      "capability",
+      "parameter"
+    ]
+  },
+  {
+    "key": "4004",
+    "issue": "https://github.com/antigem/antigem/issues/291",
+    "ref": "https://github.com/antigem/antigem/issues/291#issuecomment-7649849052",
+    "accepted": [
+      "options"
+    ]
+  },
+  {
+    "key": "5013",
+    "issue": "https://github.com/hydra-db/selfgraph/issues/1252",
+    "ref": "https://github.com/hydra-db/selfgraph/pull/1253",
+    "accepted": [
+      "credential_source"
+    ]
+  },
+  {
+    "key": "5083",
+    "issue": "https://github.com/getloopscale/loopzero/issues/49",
+    "ref": "https://github.com/getloopscale/loopzero/issues/49",
+    "accepted": [
+      "credential_source"
+    ]
+  }
+]

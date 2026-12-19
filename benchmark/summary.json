@@ -1,0 +1,148 @@
+{
+  "issues": 50,
+  "repositories": 39,
+  "comments_read": 132,
+  "follow_up": {
+    "cases": 42,
+    "basic": 13,
+    "cheap": 19,
+    "richer": 29,
+    "outcomes": {
+      "Richer only": 16,
+      "Neither": 13,
+      "Both": 13
+    }
+  },
+  "opening_evidence_only": {
+    "cases": 3,
+    "basic": 1,
+    "cheap": 2,
+    "richer": 3,
+    "outcomes": {
+      "Richer only": 2,
+      "Both": 1
+    }
+  },
+  "unresolved": {
+    "cases": 5,
+    "basic": 0,
+    "cheap": 0,
+    "richer": 0,
+    "outcomes": {
+      "Unresolved": 5
+    }
+  },
+  "all": {
+    "cases": 50,
+    "basic": 14,
+    "cheap": 21,
+    "richer": 32,
+    "outcomes": {
+      "Richer only": 18,
+      "Neither": 13,
+      "Both": 14,
+      "Unresolved": 5
+    }
+  },
+  "by_search": {
+    "BYOK": {
+      "cases": 8,
+      "basic": 2,
+      "cheap": 4,
+      "richer": 6,
+      "outcomes": {
+        "Richer only": 4,
+        "Neither": 2,
+        "Both": 2
+      }
+    },
+    "OpenAI-compatible": {
+      "cases": 9,
+      "basic": 4,
+      "cheap": 4,
+      "richer": 7,
+      "outcomes": {
+        "Richer only": 3,
+        "Neither": 2,
+        "Both": 4
+      }
+    },
+    "Azure": {
+      "cases": 8,
+      "basic": 4,
+      "cheap": 5,
+      "richer": 5,
+      "outcomes": {
+        "Both": 4,
+        "Neither": 3,
+        "Richer only": 1
+      }
+    },
+    "custom-provider": {
+      "cases": 9,
+      "basic": 2,
+      "cheap": 4,
+      "richer": 5,
+      "outcomes": {
+        "Both": 2,
+        "Richer only": 3,
+        "Neither": 4
+      }
+    },
+    "API-key": {
+      "cases": 8,
+      "basic": 1,
+      "cheap": 2,
+      "richer": 6,
+      "outcomes": {
+        "Neither": 2,
+        "Richer only": 5,
+        "Both": 1
+      }
+    }
+  },
+  "incremental_follow_up": [
+    "1002",
+    "1018",
+    "1019",
+    "1024",
+    "2004",
+    "2007",
+    "2011",
+    "3010",
+    "4004",
+    "4007",
+    "4009",
+    "5013",
+    "5031",
+    "5037",
+    "5043",
+    "5083"
+  ],
+  "incremental_observed": [
+    "1024",
+    "2007",
+    "2011",
+    "3010",
+    "4004",
+    "4009",
+    "5013",
+    "5031",
+    "5083"
+  ],
+  "observed_still_incremental_over_cheap": [
+    "2007",
+    "2011",
+    "4004",
+    "5013",
+    "5083"
+  ],
+  "observed_basic_abstained": [
+    "1024",
+    "2007",
+    "2011",
+    "3010",
+    "4004"
+  ],
+  "changed_advice": 20
+}
